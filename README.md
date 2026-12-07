@@ -84,7 +84,7 @@ http://localhost:8080
 
 | Variable | Description |
 |---|---|
-| PORT | Server port |
+| PORT | (http://localhost:8080/)|
 | MONGODB_URI | MongoDB connection string |
 | JWT_SECRET | JWT authentication secret |
 
