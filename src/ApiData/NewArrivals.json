@@ -1,0 +1,302 @@
+[
+  {
+    "booksid": "NA-2025-001",
+    "booksname": "The Midnight Library",
+    "authername": "Matt Haig",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780525559474-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 1200,
+    "newPrice": 950,
+    "saveAmount": 250,
+    "stock": 25,
+    "format": {
+      "paper": 950,
+      "hardcover": 1450,
+      "ebooks": 450
+    },
+    "description": "Between life and death there is a library, and within that library, the shelves go on forever. Every book provides a chance to try another life you could have lived. Nora Seed finds herself in this magical place, facing the ultimate question: what is truly fulfilling? Matt Haig crafts a deeply moving story about regret, hope, and the infinite possibilities of life. As Nora explores the books of her alternate lives, she discovers that perfection may not be the answer, and that even a small life can hold tremendous meaning. This extraordinary novel reminds us that we are all capable of so much more than we imagine.",
+    "details": {
+      "pages": 304,
+      "publisher": "Viking",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0525559474",
+      "publicationDate": "2020-09-29",
+      "dimensions": "5.5 x 1.0 x 8.4 inches",
+      "genre": "Fiction / Philosophy"
+    },
+    "reviews": [
+      {
+        "reviewer": "Ayesha Rahman",
+        "rating": 5,
+        "comment": "একটা অসাধারণ বই! এটি পড়ে আমি জীবনের প্রতি নতুন দৃষ্টিভঙ্গি পেয়েছি। Matt Haig এর লেখা সত্যিই জাদুকরী।"
+      },
+      {
+        "reviewer": "Tanvir Ahmed",
+        "rating": 5,
+        "comment": "Couldn't put it down. The concept of the midnight library is brilliant and deeply philosophical. Highly recommended!"
+      },
+      {
+        "reviewer": "Nusrat Jahan",
+        "rating": 4.5,
+        "comment": "দুর্দান্ত একটি উপন্যাস। প্রতিটি পাতা পড়তে পড়তে নিজের জীবনের সিদ্ধান্তগুলো নিয়ে ভাবতে বাধ্য হয়েছি।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love this book because it feels deeply personal — it answers the universal question, 'What if I had chosen differently?' The emotional depth, the beautiful Bengali-English fusion of storytelling, and the uplifting message that every life matters make it unforgettable."
+  },
+  {
+    "booksid": "NA-2025-002",
+    "booksname": "Atomic Habits",
+    "authername": "James Clear",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.9,
+    "oldPrice": 1100,
+    "newPrice": 850,
+    "saveAmount": 250,
+    "stock": 40,
+    "format": {
+      "paper": 850,
+      "hardcover": 1300,
+      "ebooks": 400
+    },
+    "description": "Atomic Habits is a revolutionary guide to building good habits and breaking bad ones. James Clear reveals how tiny changes in our daily routines can lead to remarkable results over time. This book is packed with practical strategies, real-life examples, and scientific insights that make habit formation simple and achievable. Whether you want to improve your health, boost productivity, or achieve personal goals, Clear's proven framework will show you exactly how to start small and stay consistent. Read this book and transform your life one tiny habit at a time, because success is not about big leaps but small, consistent steps.",
+    "details": {
+      "pages": 320,
+      "publisher": "Avery",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0735211292",
+      "publicationDate": "2018-10-16",
+      "dimensions": "6.3 x 1.1 x 9.3 inches",
+      "genre": "Self-Help / Productivity"
+    },
+    "reviews": [
+      {
+        "reviewer": "Sakib Hasan",
+        "rating": 5,
+        "comment": "এই বইটি পড়ার পর আমার দৈনন্দিন রুটিন পুরোপুরি বদলে গেছে। ছোট ছোট অভ্যাস কীভাবে বড় পরিবর্তন আনে, সেটা দারুণভাবে ব্যাখ্যা করা হয়েছে।"
+      },
+      {
+        "reviewer": "Farhana Akter",
+        "rating": 5,
+        "comment": "The best productivity book I've ever read. Simple, actionable, and life-changing. Highly recommended for students and professionals!"
+      },
+      {
+        "reviewer": "Rakibul Islam",
+        "rating": 4.5,
+        "comment": "প্র্যাকটিক্যাল উদাহরণ আর সায়েন্টিফিক ব্যাখ্যা দুটোই চমৎকার। যেকোনো বয়সের মানুষ উপকৃত হবে।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers adore this book because it turns complex psychology into simple, doable actions. The '1% better every day' philosophy resonates deeply, and the Bengali-English mixed narration makes it accessible to Bangladeshi readers of all backgrounds."
+  },
+  {
+    "booksid": "NA-2025-003",
+    "booksname": "The Alchemist",
+    "authername": "Paulo Coelho",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 900,
+    "newPrice": 700,
+    "saveAmount": 200,
+    "stock": 35,
+    "format": {
+      "paper": 700,
+      "hardcover": 1100,
+      "ebooks": 350
+    },
+    "description": "The Alchemist is a timeless tale of self-discovery and following your dreams. Paulo Coelho tells the story of Santiago, an Andalusian shepherd boy who travels from Spain to the Egyptian desert in search of a treasure buried near the Pyramids. Along the way, he meets a series of characters who teach him profound lessons about life, love, and destiny. This beautifully written novel explores the importance of listening to your heart and pursuing your personal legend. With its simple yet powerful message, The Alchemist has inspired millions of readers worldwide to chase their dreams and trust the journey of life.",
+    "details": {
+      "pages": 208,
+      "publisher": "HarperOne",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0062315007",
+      "publicationDate": "2014-04-15",
+      "dimensions": "5.3 x 0.5 x 8.0 inches",
+      "genre": "Fiction / Inspirational"
+    },
+    "reviews": [
+      {
+        "reviewer": "Mehedi Hasan",
+        "rating": 5,
+        "comment": "একটি ছোট বই, কিন্তু প্রতিটি লাইনে গভীরতা। নিজের স্বপ্নের পেছনে ছুটতে সাহস জোগায়।"
+      },
+      {
+        "reviewer": "Sumaiya Islam",
+        "rating": 4.5,
+        "comment": "A beautiful story with a life-changing message. The Bengali translation is smooth and poetic. Loved it!"
+      },
+      {
+        "reviewer": "Arif Chowdhury",
+        "rating": 5,
+        "comment": "যতবার পড়ি, ততবার নতুন কিছু শিখি। 'Personal Legend' এর ধারণাটা অসাধারণ।"
+      }
+    ],
+    "whyReadersLoveIt": "It's a short read with a lifelong impact. Readers love how the story blends Eastern spirituality with Western storytelling, and the Bengali-English edition makes it a perfect gift for anyone beginning their self-discovery journey."
+  },
+  {
+    "booksid": "NA-2025-004",
+    "booksname": "Rich Dad Poor Dad",
+    "authername": "Robert T. Kiyosaki",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg",
+      "https://images.unsplash.com/photo-1554224155-6726b3ff858f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.6,
+    "oldPrice": 1000,
+    "newPrice": 780,
+    "saveAmount": 220,
+    "stock": 50,
+    "format": {
+      "paper": 780,
+      "hardcover": 1200,
+      "ebooks": 380
+    },
+    "description": "Rich Dad Poor Dad is a personal finance classic that challenges conventional thinking about money. Robert Kiyosaki shares two contrasting perspectives on wealth from his two fathers: his educated but financially struggling biological father and his wealthy friend's father. Through these stories, he reveals why the rich get richer and the poor stay poor. This book teaches essential lessons about financial literacy, investing, and building assets. It is not just about making money, but about changing your mindset towards wealth. A must-read for anyone who wants to take control of their financial future and achieve lasting financial independence.",
+    "details": {
+      "pages": 336,
+      "publisher": "Plata Publishing",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-1612680194",
+      "publicationDate": "2017-04-11",
+      "dimensions": "4.1 x 0.9 x 7.0 inches",
+      "genre": "Personal Finance / Business"
+    },
+    "reviews": [
+      {
+        "reviewer": "Shafin Ahmed",
+        "rating": 5,
+        "comment": "আর্থিক শিক্ষার সবচেয়ে গুরুত্বপূর্ণ বইগুলোর একটি। Asset আর Liability এর পার্থক্য এবার বুঝলাম।"
+      },
+      {
+        "reviewer": "Tania Sultana",
+        "rating": 4.5,
+        "comment": "This book changed my entire perspective on money. Very eye-opening and practical for beginners."
+      },
+      {
+        "reviewer": "Kamrul Hasan",
+        "rating": 4,
+        "comment": "বাংলাদেশের প্রেক্ষাপটে কিছু উদাহরণ মিলবে না, তবুও মৌলিক শিক্ষা সার্বজনীন। পড়া উচিত।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love the relatable 'two dads' narrative that makes complex finance concepts simple. The Bengali-English edition is especially appreciated by young Bangladeshi professionals and students looking to break free from traditional money myths."
+  },
+  {
+    "booksid": "NA-2025-005",
+    "booksname": "Harry Potter and the Philosopher's Stone",
+    "authername": "J.K. Rowling",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780439708180-L.jpg",
+      "https://images.unsplash.com/photo-1592496001020-d31bd830651f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.9,
+    "oldPrice": 1500,
+    "newPrice": 1180,
+    "saveAmount": 320,
+    "stock": 30,
+    "format": {
+      "paper": 1180,
+      "hardcover": 1750,
+      "ebooks": 550
+    },
+    "description": "Harry Potter and the Philosopher's Stone is the magical beginning of an unforgettable journey. J.K. Rowling introduces us to Harry, a young boy who discovers on his eleventh birthday that he is a wizard. He is whisked away to Hogwarts School of Witchcraft and Wizardry, where he makes lifelong friends, learns magic, and uncovers the truth about his mysterious past. This enchanting novel is full of adventure, friendship, and wonder. It captivates readers of all ages with its vivid imagination and heartfelt storytelling. A spellbinding masterpiece that opens the door to a world where magic is real and anything is possible.",
+    "details": {
+      "pages": 352,
+      "publisher": "Scholastic",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0439708180",
+      "publicationDate": "1998-09-01",
+      "dimensions": "5.2 x 0.9 x 7.6 inches",
+      "genre": "Fantasy / Young Adult"
+    },
+    "reviews": [
+      {
+        "reviewer": "Ridoy Khan",
+        "rating": 5,
+        "comment": "শৈশবের সেরা বই! হগওয়ার্টসের জাদু এখনো আমাকে মুগ্ধ করে। বাংলা অনুবাদও দারুণ।"
+      },
+      {
+        "reviewer": "Ishrat Jahan",
+        "rating": 5,
+        "comment": "A timeless classic that never gets old. Perfect for both children and adults. The illustrations are beautiful too!"
+      },
+      {
+        "reviewer": "Nayeem Hossain",
+        "rating": 4.5,
+        "comment": "পড়তে শুরু করলে থামানো মুশকিল। কল্পনার জগতে হারিয়ে যেতে চাইলে এটাই সেরা।"
+      }
+    ],
+    "whyReadersLoveIt": "No book creates a world as immersive as Hogwarts. Readers love the nostalgia, the friendship between Harry, Ron, and Hermione, and how the Bengali-English edition brings the magic closer to home for Bangladeshi fans."
+  },
+  {
+    "booksid": "NA-2025-006",
+    "booksname": "Think and Grow Rich",
+    "authername": "Napoleon Hill",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781585424337-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 950,
+    "newPrice": 720,
+    "saveAmount": 230,
+    "stock": 45,
+    "format": {
+      "paper": 720,
+      "hardcover": 1150,
+      "ebooks": 360
+    },
+    "description": "Think and Grow Rich is one of the most influential self-help books ever written. Napoleon Hill spent decades studying the world's most successful people and distilled their wisdom into thirteen proven principles of success. This book teaches you how to harness the power of your thoughts, set clear goals, develop unwavering faith, and take persistent action. It goes beyond material wealth and explores the mindset required for lasting achievement. Millions of readers have used these timeless principles to transform their lives. Whether you are an entrepreneur, student, or dreamer, this book provides the blueprint for turning your desires into reality.",
+    "details": {
+      "pages": 320,
+      "publisher": "TarcherPerigee",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-1585424337",
+      "publicationDate": "2005-08-18",
+      "dimensions": "4.2 x 0.9 x 7.0 inches",
+      "genre": "Self-Help / Success"
+    },
+    "reviews": [
+      {
+        "reviewer": "Sabbir Rahman",
+        "rating": 5,
+        "comment": "ক্লাসিক একটি বই। চিন্তার শক্তি কীভাবে বাস্তব ফলাফল দেয়, সেটা অসাধারণভাবে ব্যাখ্যা করা হয়েছে।"
+      },
+      {
+        "reviewer": "Maliha Noor",
+        "rating": 4.5,
+        "comment": "The 13 principles are gold. A bit old-school but the core message is timeless. Worth reading multiple times!"
+      },
+      {
+        "reviewer": "Fahim Uddin",
+        "rating": 4.5,
+        "comment": "বাংলা অনুবাদ খুব সুন্দর। আর্থিক ও মানসিক সমৃদ্ধির জন্য চমৎকার গাইড।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love that this book focuses on mindset before money. The 13 principles are simple yet powerful, and the Bengali-English edition makes the century-old wisdom feel fresh and relevant for today's Bangladeshi readers."
+  }
+]

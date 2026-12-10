@@ -12,10 +12,11 @@ app.use(cookieParser());
 
 //Define my routes
 
-app.use(require('./Routes/all.Routes'));
-app.use(require('./Routes/all.Routes'));
-app.use(require('./Routes/all.Routes'));
-app.use(require('./Routes/all.Routes'));
+app.use(require('./Routes/user.Routes'));
+app.use(require('./Routes/user.Routes'));
+app.use(require('./Routes/user.Routes'));
+app.use(require('./Routes/user.Routes'));
+app.use(require('./Routes/newArrivalsBooks.Route'))
 
 app.get('/', (req,res)=>{
   res.send('Our server is okay running successfully.')
