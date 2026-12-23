@@ -1,0 +1,602 @@
+[
+  {
+    "booksid": "FE-2025-001",
+    "booksname": "The Kite Runner - দ্য কাইট রানার",
+    "authername": "Khaled Hosseini",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781594631931-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 950,
+    "newPrice": 720,
+    "saveAmount": 230,
+    "stock": 38,
+    "format": {
+      "paper": 720,
+      "hardcover": 1100,
+      "ebooks": 360
+    },
+    "description": "Amir and Hassan grow up together in Kabul, flying kites and sharing secrets, yet separated by social class and ethnic tensions. When a terrible event shatters their friendship, Amir carries the weight of his guilt for decades. Years later, an opportunity for redemption leads him back to Taliban-ruled Afghanistan to atone for his past. Khaled Hosseini's debut novel is a powerful story of betrayal, loyalty, and the possibility of redemption. It offers a heartbreaking glimpse of Afghan history and culture, while exploring universal themes of guilt, love, and the courage to do what is right. A truly unforgettable and deeply moving novel.",
+    "details": {
+      "pages": 371,
+      "publisher": "Riverhead Books",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-1594631931",
+      "publicationDate": "2003-05-29",
+      "dimensions": "5.1 x 0.9 x 7.8 inches",
+      "genre": "Fiction / Historical"
+    },
+    "reviews": [
+      {
+        "reviewer": "Sadman Rahman",
+        "rating": 5,
+        "comment": "কাঁদিয়ে ছেড়েছে! বন্ধুত্ব, বিশ্বাসঘাতকতা আর মুক্তির গল্প এত হৃদয়স্পর্শী হতে পারে ভাবিনি।"
+      },
+      {
+        "reviewer": "Farhana Islam",
+        "rating": 5,
+        "comment": "A masterpiece. Hosseini's storytelling is powerful and unforgettable. I was in tears by the end."
+      },
+      {
+        "reviewer": "Naimul Hasan",
+        "rating": 4.5,
+        "comment": "আফগানিস্তানের ইতিহাস ও সংস্কৃতির সাথে পরিচয় করিয়ে দেয়। প্রতিটি পাতা টান টান উত্তেজনা।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love it because it's impossible to forget. The emotional weight of Amir's guilt and his journey toward redemption resonates deeply — and the Bengali-English edition makes Afghan culture feel close and relatable for Bangladeshi readers."
+  },
+  {
+    "booksid": "FE-2025-002",
+    "booksname": "The Da Vinci Code - দ্য দা ভিঞ্চি কোড",
+    "authername": "Dan Brown",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780307474278-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 900,
+    "newPrice": 680,
+    "saveAmount": 220,
+    "stock": 52,
+    "format": {
+      "paper": 680,
+      "hardcover": 1050,
+      "ebooks": 330
+    },
+    "description": "Robert Langdon, a Harvard symbologist, is summoned to Paris only to discover a murder in the Louvre and a cryptic trail of clues pointing to a conspiracy centuries in the making. Teaming up with cryptologist Sophie Neveu, Langdon races across Europe to uncover the truth about a secret society and a hidden mystery connected to the Holy Grail. Dan Brown's masterful thriller blends art history, religion, and code-breaking into an irresistible puzzle. With relentless pacing and clever twists, this novel keeps readers turning pages late into the night. It is a thrilling, thought-provoking adventure that sparks debate and challenges assumptions about history.",
+    "details": {
+      "pages": 489,
+      "publisher": "Anchor",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0307474278",
+      "publicationDate": "2003-03-18",
+      "dimensions": "5.2 x 1.1 x 8.0 inches",
+      "genre": "Thriller / Mystery"
+    },
+    "reviews": [
+      {
+        "reviewer": "Tanvir Alam",
+        "rating": 5,
+        "comment": "পড়া শুরু করে থামানো যায় না! প্রতিটি অধ্যায়ে নতুন রহস্য। রাত জেগে শেষ করেছি।"
+      },
+      {
+        "reviewer": "Sultana Parvin",
+        "rating": 4.5,
+        "comment": "Fast-paced and brilliantly researched. The mix of art history and conspiracy is addictive!"
+      },
+      {
+        "reviewer": "Rashed Khan",
+        "rating": 4.5,
+        "comment": "ঐতিহাসিক তথ্য আর কল্পনার মিশ্রণ চমৎকার। বিতর্কিত হলেও পড়তে ভালো লাগে।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love the relentless pace, clever puzzles, and how it blends real art history with fiction. It's the perfect page-turner that makes you question everything you thought you knew."
+  },
+  {
+    "booksid": "FE-2025-003",
+    "booksname": "Pride and Prejudice - প্রাইড অ্যান্ড প্রেজুডিস",
+    "authername": "Jane Austen",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 800,
+    "newPrice": 600,
+    "saveAmount": 200,
+    "stock": 40,
+    "format": {
+      "paper": 600,
+      "hardcover": 980,
+      "ebooks": 300
+    },
+    "description": "Pride and Prejudice follows Elizabeth Bennet as she navigates family pressures, love, and social expectations in Regency England. When she meets the proud and wealthy Mr. Darcy, first impressions create misunderstandings and sharp-witted exchanges. As the plot unfolds, both must confront their own flaws, misunderstandings, and the tension between love and pride. Jane Austen's classic is a sparkling comedy of manners, filled with witty dialogue and unforgettable characters. It offers a timeless exploration of love, class, and self-understanding that resonates with modern readers. Beautifully written and endlessly charming, this novel remains one of the most beloved love stories ever published.",
+    "details": {
+      "pages": 432,
+      "publisher": "Penguin Classics",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0141439518",
+      "publicationDate": "2003-01-28",
+      "dimensions": "5.1 x 1.0 x 7.8 inches",
+      "genre": "Classic Romance"
+    },
+    "reviews": [
+      {
+        "reviewer": "Nusrat Jahan",
+        "rating": 5,
+        "comment": "এлизабেথ আর মিস্টার ডার্সির রসায়ন অসাধারণ! ক্লাসিক রোমান্সের সেরা উদাহরণ।"
+      },
+      {
+        "reviewer": "Aparna Das",
+        "rating": 5,
+        "comment": "Witty, romantic, and timeless. Austen's observations on society still ring true today!"
+      },
+      {
+        "reviewer": "Mizanur Rahman",
+        "rating": 4.5,
+        "comment": "প্রথমে একটু ধীর মনে হয়েছে, কিন্তু পড়তে পড়তে মুগ্ধ হয়ে গেছি। চমৎকার লেখা।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love the witty banter between Elizabeth and Darcy, the sharp social commentary, and how the romance unfolds slowly and believably. It's a comfort read that never gets old."
+  },
+  {
+    "booksid": "FE-2025-004",
+    "booksname": "The 7 Habits of Highly Effective People - দ্য সেভেন হ্যাবিটস",
+    "authername": "Stephen R. Covey",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781982137274-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.9,
+    "oldPrice": 1000,
+    "newPrice": 780,
+    "saveAmount": 220,
+    "stock": 60,
+    "format": {
+      "paper": 780,
+      "hardcover": 1180,
+      "ebooks": 380
+    },
+    "description": "The 7 Habits of Highly Effective People is Stephen Covey's influential guide to personal and professional effectiveness. Covey presents a principle-centered approach, moving from dependence to independence and ultimately to interdependence. The habits cover proactivity, setting goals, prioritizing what matters, seeking understanding, and continuous self-renewal. Unlike quick fixes, this book focuses on deep, lasting change in character and mindset. Filled with memorable anecdotes and practical advice, it has helped millions improve relationships, productivity, and purpose. Whether you are a student, leader, or professional, these timeless principles provide a framework for living with integrity, focus, and fulfillment.",
+    "details": {
+      "pages": 432,
+      "publisher": "Simon & Schuster",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-1982137274",
+      "publicationDate": "2020-05-19",
+      "dimensions": "5.5 x 1.1 x 8.4 inches",
+      "genre": "Self-Help / Leadership"
+    },
+    "reviews": [
+      {
+        "reviewer": "Kamrul Hasan",
+        "rating": 5,
+        "comment": "জীবন বদলে দেওয়ার মতো একটি বই। প্রতিটি হ্যাবিট আলাদাভাবে জীবনে প্রয়োগ করা যায়।"
+      },
+      {
+        "reviewer": "Sharmin Akter",
+        "rating": 5,
+        "comment": "A classic in every sense. Covey's principles are timeless and deeply practical. Highly recommended!"
+      },
+      {
+        "reviewer": "Mamun Hossain",
+        "rating": 4.5,
+        "comment": "ব্যবসা ও ব্যক্তিগত জীবনের জন্য দুটোই উপকারী। একবার পড়লে বারবার পড়তে হবে।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love its practical, principle-based approach that goes beyond quick motivation. The 7 habits provide a complete framework for personal growth that works in real life."
+  },
+  {
+    "booksid": "FE-2025-005",
+    "booksname": "Educated - এডুকেটেড",
+    "authername": "Tara Westover",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780399590504-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 1050,
+    "newPrice": 820,
+    "saveAmount": 230,
+    "stock": 42,
+    "format": {
+      "paper": 820,
+      "hardcover": 1250,
+      "ebooks": 400
+    },
+    "description": "Educated is Tara Westover's powerful memoir about growing up in a strict, survivalist family in rural Idaho. Prevented from attending school, she spends her childhood working in her father's dangerous junkyard and is denied medical care. Driven by curiosity, Tara begins teaching herself and eventually earns a place at university. Her journey takes her to Cambridge and Harvard, but education comes with a painful cost: growing apart from her family. This stunning memoir explores how education can transform a life while exposing the tensions between loyalty and self-discovery. It is a story of resilience, courage, and the liberating power of knowledge.",
+    "details": {
+      "pages": 352,
+      "publisher": "Random House",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0399590504",
+      "publicationDate": "2018-02-20",
+      "dimensions": "5.6 x 1.1 x 8.4 inches",
+      "genre": "Memoir / Autobiography"
+    },
+    "reviews": [
+      {
+        "reviewer": "Tasnova Rahman",
+        "rating": 5,
+        "comment": "বিশ্বাস করা কঠিন এমন এক জীবনের গল্প! শিক্ষার শক্তি আর পরিবারের প্রতি টানাপোড়েন অসাধারণভাবে ফুটে উঠেছে।"
+      },
+      {
+        "reviewer": "Jayed Hossain",
+        "rating": 5,
+        "comment": "Unbelievable and inspiring. I couldn't put it down. Her journey from junkyard to Cambridge is breathtaking!"
+      },
+      {
+        "reviewer": "Runa Laila",
+        "rating": 4.5,
+        "comment": "হৃদয়স্পর্শী একটি মেমোয়ার। নিজের পরিবার থেকে দূরে সরে যাওয়ার কষ্ট সত্যিই গভীর।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love the raw honesty of Tara's journey and the inspiring message that education can transform even the most difficult life. It sparks deep reflection on identity, family, and freedom."
+  },
+  {
+    "booksid": "FE-2025-006",
+    "booksname": "The Book Thief - দ্য বুক থিফ",
+    "authername": "Markus Zusak",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780375842207-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.9,
+    "oldPrice": 900,
+    "newPrice": 700,
+    "saveAmount": 200,
+    "stock": 35,
+    "format": {
+      "paper": 700,
+      "hardcover": 1080,
+      "ebooks": 340
+    },
+    "description": "The Book Thief is a hauntingly beautiful novel narrated by Death itself. Set in Nazi Germany, it follows Liesel Meminger, a young girl sent to live with foster parents. Amidst the horror of war, Liesel finds comfort in stealing books and sharing stories with her neighbors and the Jewish man hiding in their basement. Markus Zusak's lyrical prose and unique narrative voice illuminate the power of words to sustain hope in the darkest of times. This unforgettable novel reveals the beauty of humanity even amidst cruelty and suffering. A powerful and deeply moving read that celebrates courage, friendship, and the love of books.",
+    "details": {
+      "pages": 552,
+      "publisher": "Knopf Books",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0375842207",
+      "publicationDate": "2006-03-14",
+      "dimensions": "5.5 x 1.3 x 8.3 inches",
+      "genre": "Historical Fiction / Young Adult"
+    },
+    "reviews": [
+      {
+        "reviewer": "Sadia Sultana",
+        "rating": 5,
+        "comment": "ডেথের চোখে গল্প বলা - এত ব্যতিক্রমী ও হৃদয়স্পর্শী! দ্বিতীয় বিশ্বযুদ্ধের ভয়াবহতা আর মানুষের সহানুভূতি অসাধারণ।"
+      },
+      {
+        "reviewer": "Arif Hossain",
+        "rating": 5,
+        "comment": "One of the most beautifully written books I've ever read. Death as the narrator is a brilliant choice!"
+      },
+      {
+        "reviewer": "Mariam Chowdhury",
+        "rating": 4.5,
+        "comment": "কিছু অংশ কঠিন হলেও শেষের দিকে কেঁদে ফেলেছি। বইপ্রেমীদের জন্য অবশ্যই পড়া উচিত।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love the unique narrative voice of Death, the poetic prose, and the tender story of a girl who finds hope through books. It's a beautiful reminder of the power of words."
+  },
+  {
+    "booksid": "FE-2025-007",
+    "booksname": "Man's Search for Meaning - ম্যানস সার্চ ফর মিনিং",
+    "authername": "Viktor E. Frankl",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780807014295-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.9,
+    "oldPrice": 850,
+    "newPrice": 650,
+    "saveAmount": 200,
+    "stock": 45,
+    "format": {
+      "paper": 650,
+      "hardcover": 1000,
+      "ebooks": 320
+    },
+    "description": "Man's Search for Meaning is Viktor Frankl's profound account of his time in Nazi concentration camps and his search for meaning in the face of unimaginable suffering. Frankl, a psychiatrist, observed that those who survived often had a sense of purpose that carried them through. He argues that meaning can be found in work, love, and courage during unavoidable suffering. This book blends memoir and psychology to offer a timeless framework for coping with life's challenges. It has changed countless lives and remains essential reading for anyone seeking purpose, resilience, and inner strength. A deeply moving and intellectually rigorous classic.",
+    "details": {
+      "pages": 184,
+      "publisher": "Beacon Press",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0807014295",
+      "publicationDate": "2006-06-01",
+      "dimensions": "4.9 x 0.6 x 7.2 inches",
+      "genre": "Psychology / Memoir"
+    },
+    "reviews": [
+      {
+        "reviewer": "Rashedul Islam",
+        "rating": 5,
+        "comment": "ছোট একটি বই, কিন্তু প্রতিটি লাইন জীবনের অর্থ খুঁজতে শেখায়। কঠিন সময়ে অনুপ্রেরণা দেয়।"
+      },
+      {
+        "reviewer": "Lubna Farzana",
+        "rating": 5,
+        "comment": "Life-changing. Frankl's wisdom on finding meaning in suffering is deeply moving and universally applicable."
+      },
+      {
+        "reviewer": "Tuhin Hasan",
+        "rating": 4.5,
+        "comment": "দ্বিতীয় বিশ্বযুদ্ধের কনসেনট্রেশন ক্যাম্পের বর্ণনা কঠিন হলেও দার্শনিক শিক্ষা অসাধারণ।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love its profound message that meaning can be found even in the worst circumstances. Frankl's story inspires resilience and gives hope to anyone going through tough times."
+  },
+  {
+    "booksid": "FE-2025-008",
+    "booksname": "To Kill a Mockingbird - টু কিল আ মকিংবার্ড",
+    "authername": "Harper Lee",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780060935467-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.9,
+    "oldPrice": 850,
+    "newPrice": 640,
+    "saveAmount": 210,
+    "stock": 47,
+    "format": {
+      "paper": 640,
+      "hardcover": 990,
+      "ebooks": 310
+    },
+    "description": "To Kill a Mockingbird is Harper Lee's enduring classic about racial injustice in the American South. Narrated by young Scout Finch, it tells of her father Atticus, a lawyer who defends a black man falsely accused of a crime. Through Scout's innocent eyes, readers witness the cruelty and prejudice of the adult world, as well as the quiet courage of those who stand up for what is right. This moving novel explores themes of morality, empathy, and growing up. Warm, wise, and deeply human, it remains one of the most beloved and widely read novels in American literature, teaching generations the importance of seeing the world through another's eyes.",
+    "details": {
+      "pages": 336,
+      "publisher": "Harper Perennial",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0060935467",
+      "publicationDate": "2005-07-05",
+      "dimensions": "5.3 x 0.9 x 8.0 inches",
+      "genre": "Classic Fiction / Drama"
+    },
+    "reviews": [
+      {
+        "reviewer": "Shafin Ahmed",
+        "rating": 5,
+        "comment": "অ্যাটিকাস ফিঞ্চ আমার প্রিয় চরিত্র হয়ে গেছেন। ন্যায়বিচার আর নৈতিকতার এত সুন্দর শিক্ষা আর কোথাও পাইনি।"
+      },
+      {
+        "reviewer": "Nusrat Jahan",
+        "rating": 5,
+        "comment": "A timeless classic. Scout's innocence makes the heavy themes of racism and justice even more powerful."
+      },
+      {
+        "reviewer": "Imtiaz Kabir",
+        "rating": 4.5,
+        "comment": "ছোটবেলার দৃষ্টিকোণ থেকে বলা গল্পটি অসাধারণ। প্রতিটি বাবা-মা ও শিক্ষার্থীর পড়া উচিত।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love Atticus Finch's moral courage and Scout's innocent perspective. It teaches empathy and justice in a way that stays with you forever, making it a must-read classic."
+  },
+  {
+    "booksid": "FE-2025-009",
+    "booksname": "The Four Agreements - দ্য ফোর অ্যাগ্রিমেন্টস",
+    "authername": "Don Miguel Ruiz",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781878424310-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 800,
+    "newPrice": 620,
+    "saveAmount": 180,
+    "stock": 50,
+    "format": {
+      "paper": 620,
+      "hardcover": 950,
+      "ebooks": 300
+    },
+    "description": "The Four Agreements is Don Miguel Ruiz's concise yet transformative guide to personal freedom based on ancient Toltec wisdom. He presents four simple rules: be impeccable with your word, don't take anything personally, don't make assumptions, and always do your best. These agreements offer a practical roadmap to happiness, reduced suffering, and healthier relationships. Ruiz explains how limiting beliefs and agreements we made in childhood cause needless pain, and how we can choose new ones. This short, accessible book has inspired millions worldwide. Its timeless teachings provide simple truths that can help anyone live with greater peace, joy, and authenticity.",
+    "details": {
+      "pages": 144,
+      "publisher": "Amber-Allen Publishing",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-1878424310",
+      "publicationDate": "1997-11-07",
+      "dimensions": "5.5 x 0.5 x 8.5 inches",
+      "genre": "Spirituality / Self-Help"
+    },
+    "reviews": [
+      {
+        "reviewer": "Rokeya Sultana",
+        "rating": 5,
+        "comment": "চারটি সরল নিয়ম - কিন্তু জীবন বদলে দেওয়ার জন্য যথেষ্ট। ছোট একটি বই, বড় প্রভাব।"
+      },
+      {
+        "reviewer": "Sabbir Rahman",
+        "rating": 4.5,
+        "comment": "Simple, powerful, and easy to apply. The four agreements are transformative if practiced daily!"
+      },
+      {
+        "reviewer": "Nasrin Akter",
+        "rating": 4.5,
+        "comment": "সম্পর্ক ও মানসিক শান্তির জন্য অসাধারণ একটি বই। বারবার পড়ার মতো।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love its simplicity and practicality. The four agreements are easy to remember and can be applied immediately — many report reduced stress and better relationships after reading."
+  },
+  {
+    "booksid": "FE-2025-010",
+    "booksname": "Becoming - বিকামিং",
+    "authername": "Michelle Obama",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781524763138-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 1300,
+    "newPrice": 1000,
+    "saveAmount": 300,
+    "stock": 44,
+    "format": {
+      "paper": 1000,
+      "hardcover": 1550,
+      "ebooks": 480
+    },
+    "description": "Becoming is Michelle Obama's intimate memoir about her life from childhood on Chicago's South Side to the White House. She reflects on her journey through Princeton, Harvard Law, her career, marriage, and the challenges of being First Lady. With honesty and warmth, she shares her struggles with balance, identity, and finding purpose. This beautifully written book reveals the experiences and values that shaped one of the world's most admired women. It is at once a personal story and a powerful call to discover your own voice. Inspiring, candid, and moving, Becoming celebrates the journey of self-discovery and the courage to live authentically.",
+    "details": {
+      "pages": 448,
+      "publisher": "Crown",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-1524763138",
+      "publicationDate": "2018-11-13",
+      "dimensions": "6.3 x 1.3 x 9.4 inches",
+      "genre": "Memoir / Autobiography"
+    },
+    "reviews": [
+      {
+        "reviewer": "Ayesha Siddika",
+        "rating": 5,
+        "comment": "মিশেল ওবামার জীবনের গল্প সত্যিই অনুপ্রেরণামূলক। সততা আর উষ্ণতা প্রতিটি পাতায় অনুভূত হয়।"
+      },
+      {
+        "reviewer": "Rafi Chowdhury",
+        "rating": 5,
+        "comment": "Honest, inspiring, and beautifully written. Her journey from South Side to the White House is remarkable!"
+      },
+      {
+        "reviewer": "Sumaiya Akter",
+        "rating": 4.5,
+        "comment": "নারীর ক্ষমতায়নের একটি চমৎকার উদাহরণ। তরুণীদের অবশ্যই পড়া উচিত।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love Michelle Obama's honesty and relatability. She shares her struggles and doubts alongside her achievements, making the book feel like a conversation with a wise friend."
+  },
+  {
+    "booksid": "FE-2025-011",
+    "booksname": "The Catcher in the Rye - দ্য ক্যাচার ইন দ্য রাই",
+    "authername": "J.D. Salinger",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780316769488-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.6,
+    "oldPrice": 850,
+    "newPrice": 650,
+    "saveAmount": 200,
+    "stock": 41,
+    "format": {
+      "paper": 650,
+      "hardcover": 1000,
+      "ebooks": 320
+    },
+    "description": "The Catcher in the Rye is J.D. Salinger's classic coming-of-age novel narrated by Holden Caulfield. Expelled from prep school, sixteen-year-old Holden wanders through New York City, searching for connection and meaning while railing against the phoniness of the adult world. His voice—raw, funny, and heartbreakingly honest—captures the confusion and alienation of adolescence. This landmark novel has been both banned and celebrated, resonating with generations of readers. It remains an iconic exploration of youth, identity, and the longing to protect innocence. A slim, unforgettable book that continues to speak to anyone who has ever felt lost or misunderstood.",
+    "details": {
+      "pages": 277,
+      "publisher": "Little, Brown",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0316769488",
+      "publicationDate": "1991-05-01",
+      "dimensions": "4.2 x 0.8 x 7.0 inches",
+      "genre": "Coming-of-Age / Classic"
+    },
+    "reviews": [
+      {
+        "reviewer": "Nirjhor Rahman",
+        "rating": 5,
+        "comment": "হোল্ডেনের কণ্ঠস্বর এত বাস্তব! কিশোর মনোভাব আর অসংলগ্নতা সত্যিই চমৎকারভাবে ধরা পড়েছে।"
+      },
+      {
+        "reviewer": "Fariha Islam",
+        "rating": 4.5,
+        "comment": "A raw, honest portrayal of teenage angst. Holden is flawed but relatable. A classic for a reason!"
+      },
+      {
+        "reviewer": "Tanvir Hasan",
+        "rating": 4,
+        "comment": "শুরুতে একটু অদ্ভুত লাগলেও ধীরে ধীরে মুগ্ধ করে। তরুণদের কিশোর বয়সের অনুভূতি বোঝায়।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love Holden's authentic voice and his refusal to accept the adult world's hypocrisy. It's a book that speaks directly to anyone who has ever felt out of place or misunderstood."
+  },
+  {
+    "booksid": "FE-2025-012",
+    "booksname": "A Brief History of Time - আ ব্রিফ হিস্ট্রি অফ টাইম",
+    "authername": "Stephen Hawking",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 1000,
+    "newPrice": 780,
+    "saveAmount": 220,
+    "stock": 39,
+    "format": {
+      "paper": 780,
+      "hardcover": 1180,
+      "ebooks": 380
+    },
+    "description": "A Brief History of Time is Stephen Hawking's landmark exploration of the universe's biggest questions. From the Big Bang to black holes, he explains complex topics like space, time, and quantum physics in accessible and engaging language. Hawking explores the origins of the universe, the nature of time, and the possibility of a unified theory. This book transformed how millions understand science and our place in the cosmos. Deeply insightful yet approachable, it remains one of the most influential science books ever written. Whether you're a student, a curious reader, or a lifelong learner, it will expand your understanding of the universe and your imagination.",
+    "details": {
+      "pages": 212,
+      "publisher": "Bantam",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0553380163",
+      "publicationDate": "1998-09-01",
+      "dimensions": "5.3 x 0.7 x 8.4 inches",
+      "genre": "Science / Cosmology"
+    },
+    "reviews": [
+      {
+        "reviewer": "Sakib Hossain",
+        "rating": 5,
+        "comment": "মহাবিশ্বের রহস্য এত সহজে বোঝানো হয়েছে যে অবাক হতে হয়! বিজ্ঞানপ্রেমীদের জন্য অবশ্যপাঠ্য।"
+      },
+      {
+        "reviewer": "Farzana Rahman",
+        "rating": 4.5,
+        "comment": "Mind-expanding! Hawking makes complex physics understandable for everyone. A true masterpiece of science writing."
+      },
+      {
+        "reviewer": "Rifat Chowdhury",
+        "rating": 4.5,
+        "comment": "কিছু অংশ কঠিন মনে হতে পারে, তবুও অসাধারণ। মহাবিশ্ব সম্পর্কে নতুন দৃষ্টিভঙ্গি দেয়।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love how Hawking explains the universe's biggest mysteries in simple, engaging language. It sparks wonder and curiosity, making science feel accessible and exciting."
+  }
+]

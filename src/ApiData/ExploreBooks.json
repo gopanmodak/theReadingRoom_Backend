@@ -1,0 +1,522 @@
+[
+  {
+    "booksid": "EX-2025-001",
+    "booksname": "The Hobbit - দ্য হবিট",
+    "authername": "J.R.R. Tolkien",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 1100,
+    "newPrice": 850,
+    "saveAmount": 250,
+    "stock": 35,
+    "format": {"paper": 850, "hardcover": 1300, "ebooks": 420},
+    "description": "The Hobbit is J.R.R. Tolkien's enchanting prelude to The Lord of the Rings. Bilbo Baggins, a comfortable and unadventurous hobbit, is swept into an epic quest by the wizard Gandalf and thirteen dwarves. Their mission: reclaim the dwarves' treasure from the dragon Smaug. Along the way, Bilbo encounters trolls, goblins, giant spiders, and a mysterious creature named Gollum. This charming fantasy adventure showcases Tolkien's extraordinary world-building and storytelling genius. It is a timeless tale of courage, friendship, and discovering hidden potential. Perfect for readers of all ages, The Hobbit is a magical gateway into the world of Middle-earth.",
+    "details": {"pages": 310, "publisher": "Mariner Books", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0547928227", "publicationDate": "2012-09-18", "dimensions": "5.5 x 0.9 x 8.2 inches", "genre": "Fantasy / Adventure"},
+    "reviews": [
+      {"reviewer": "Sabbir Ahmed", "rating": 5, "comment": "মিডল আর্থের জাদু এখনো জীবন্ত! বিলবোর অ্যাডভেঞ্চার পড়তে পড়তে হারিয়ে গিয়েছিলাম।"},
+      {"reviewer": "Nusrat Jahan", "rating": 5, "comment": "A magical adventure that never gets old. Tolkien's imagination is unmatched. Perfect for fantasy lovers!"},
+      {"reviewer": "Rashed Khan", "rating": 4.5, "comment": "চমৎকার একটি ফ্যান্টাসি উপন্যাস। ছোটদের পাশাপাশি বড়দেরও ভালো লাগবে।"}
+    ],
+    "whyReadersLoveIt": "Readers love the cozy yet epic journey and Bilbo's transformation from timid hobbit to hero. It's a comfort read that opens the door to a magical world."
+  },
+  {
+    "booksid": "EX-2025-002",
+    "booksname": "The Catcher in the Rye - দ্য ক্যাচার ইন দ্য রাই",
+    "authername": "J.D. Salinger",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780316769488-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.6,
+    "oldPrice": 850,
+    "newPrice": 650,
+    "saveAmount": 200,
+    "stock": 41,
+    "format": {"paper": 650, "hardcover": 1000, "ebooks": 320},
+    "description": "The Catcher in the Rye is J.D. Salinger's classic coming-of-age novel narrated by Holden Caulfield. Expelled from prep school, sixteen-year-old Holden wanders through New York City, searching for connection and meaning while railing against the phoniness of the adult world. His voice—raw, funny, and heartbreakingly honest—captures the confusion and alienation of adolescence. This landmark novel has been both banned and celebrated, resonating with generations of readers. It remains an iconic exploration of youth, identity, and the longing to protect innocence. A slim, unforgettable book that continues to speak to anyone who has ever felt lost or misunderstood.",
+    "details": {"pages": 277, "publisher": "Little, Brown", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0316769488", "publicationDate": "1991-05-01", "dimensions": "4.2 x 0.8 x 7.0 inches", "genre": "Coming-of-Age / Classic"},
+    "reviews": [
+      {"reviewer": "Nirjhor Rahman", "rating": 5, "comment": "হোল্ডেনের কণ্ঠস্বর এত বাস্তব! কিশোর মনোভাব আর অসংলগ্নতা সত্যিই চমৎকারভাবে ধরা পড়েছে।"},
+      {"reviewer": "Fariha Islam", "rating": 4.5, "comment": "A raw, honest portrayal of teenage angst. Holden is flawed but relatable. A classic for a reason!"},
+      {"reviewer": "Tanvir Hasan", "rating": 4, "comment": "শুরুতে একটু অদ্ভুত লাগলেও ধীরে ধীরে মুগ্ধ করে। তরুণদের কিশোর বয়সের অনুভূতি বোঝায়।"}
+    ],
+    "whyReadersLoveIt": "Readers love Holden's authentic voice and his refusal to accept the adult world's hypocrisy. It's a book that speaks directly to anyone who has ever felt out of place."
+  },
+  {
+    "booksid": "EX-2025-003",
+    "booksname": "The Fault in Our Stars - দ্য ফল্ট ইন আওয়ার স্টারস",
+    "authername": "John Green",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780142424179-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 900,
+    "newPrice": 700,
+    "saveAmount": 200,
+    "stock": 45,
+    "format": {"paper": 700, "hardcover": 1080, "ebooks": 340},
+    "description": "The Fault in Our Stars is John Green's heart-wrenching novel about Hazel Grace Lancaster, a teenager living with cancer. At a support group, she meets Augustus Waters, and together they embark on a journey of love, loss, and philosophical questioning. Hazel and Augustus share a fierce connection that challenges them to confront mortality with humor and courage. Green's honest, witty writing makes this book both devastating and uplifting. It explores what it means to live fully even when life is short. This unforgettable love story has touched millions of readers worldwide with its authenticity and emotional power, proving that pain is inevitable but love is worth it.",
+    "details": {"pages": 313, "publisher": "Penguin Books", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0142424179", "publicationDate": "2014-04-08", "dimensions": "5.3 x 0.8 x 8.2 inches", "genre": "Young Adult / Romance"},
+    "reviews": [
+      {"reviewer": "Ayesha Rahman", "rating": 5, "comment": "কেঁদে ফেলেছি! হ্যাজেল আর অগাস্টাসের গল্প হৃদয় ছুঁয়ে যায়। ক্যান্সারের ব্যথা আর ভালোবাসার শক্তি সুন্দরভাবে ফুটে উঠেছে।"},
+      {"reviewer": "Sakib Hasan", "rating": 4.5, "comment": "Beautiful and devastating. Green's writing is poetic and honest. One of the best YA novels ever written!"},
+      {"reviewer": "Nusrat Jahan", "rating": 4.5, "comment": "শেষের অধ্যায়গুলো পড়তে কঠিন হয়েছে। তবুও অসাধারণ একটি বই।"}
+    ],
+    "whyReadersLoveIt": "Readers love the witty dialogue, the genuine chemistry between Hazel and Augustus, and the honest handling of illness. It's a tearjerker that also makes you laugh."
+  },
+  {
+    "booksid": "EX-2025-004",
+    "booksname": "The Silent Patient - দ্য সাইলেন্ট পেশেন্ট",
+    "authername": "Alex Michaelides",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 1050,
+    "newPrice": 800,
+    "saveAmount": 250,
+    "stock": 48,
+    "format": {"paper": 800, "hardcover": 1250, "ebooks": 390},
+    "description": "The Silent Patient is Alex Michaelides's gripping psychological thriller about Alicia Berenson, a famous painter who shoots her husband and then never speaks another word. Criminal psychotherapist Theo Faber becomes obsessed with uncovering the truth behind her silence. As he delves deeper, he uncovers a mystery more twisted and dangerous than he ever imagined. This debut novel is a masterclass in suspense, filled with unexpected twists and unreliable narrators. The Silent Patient explores themes of trauma, obsession, and the lengths people will go to protect their secrets. It keeps readers guessing until the final shocking revelation. A compelling thriller that will keep you up all night.",
+    "details": {"pages": 336, "publisher": "Celadon Books", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-1250301697", "publicationDate": "2019-02-05", "dimensions": "6.4 x 1.1 x 9.3 inches", "genre": "Psychological Thriller"},
+    "reviews": [
+      {"reviewer": "Rashed Khan", "rating": 5, "comment": "শেষের টুইস্টটা কল্পনাও করিনি! সাসপেন্সের চূড়ান্ত উদাহরণ। রাত জেগে শেষ করেছি।"},
+      {"reviewer": "Farhana Akter", "rating": 4.5, "comment": "Couldn't predict the ending. A brilliant psychological thriller with an unforgettable twist!"},
+      {"reviewer": "Tanvir Alam", "rating": 5, "comment": "মাইকেলিডিসের লেখা চমৎকার। প্রতিটি অধ্যায়ে নতুন রহস্য। থ্রিলার প্রেমীদের জন্য সেরা।"}
+    ],
+    "whyReadersLoveIt": "Readers love the jaw-dropping twist and the clever structure. It's the kind of book that makes you want to reread immediately to spot the clues you missed."
+  },
+  {
+    "booksid": "EX-2025-005",
+    "booksname": "The Girl with the Dragon Tattoo - দ্য গার্ল উইথ দ্য ড্রাগন ট্যাটু",
+    "authername": "Stieg Larsson",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780307454546-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.6,
+    "oldPrice": 1150,
+    "newPrice": 880,
+    "saveAmount": 270,
+    "stock": 40,
+    "format": {"paper": 880, "hardcover": 1350, "ebooks": 420},
+    "description": "The Girl with the Dragon Tattoo is Stieg Larsson's international bestseller that launched the Millennium series. Journalist Mikael Blomkvist is hired to investigate the disappearance of a young woman from a wealthy family forty years ago. He teams up with Lisbeth Salander, a brilliant, tattooed hacker with a dark past. Together, they uncover a trail of secrets involving corporate corruption, family dysfunction, and serial murder. This gripping thriller is meticulously plotted and rich in character detail. It explores themes of violence against women, power, and justice. The Girl with the Dragon Tattoo is a dark, atmospheric, and utterly compelling read that has captivated readers worldwide.",
+    "details": {"pages": 672, "publisher": "Vintage Crime", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0307454546", "publicationDate": "2008-09-16", "dimensions": "4.2 x 1.4 x 7.5 inches", "genre": "Crime / Mystery Thriller"},
+    "reviews": [
+      {"reviewer": "Sajid Reza", "rating": 5, "comment": "লিসবেথ সালান্ডার অসাধারণ চরিত্র! জটিল প্লট আর সাসপেন্সে ভরপুর।"},
+      {"reviewer": "Taslima Akter", "rating": 4.5, "comment": "Dark, gripping, and brilliantly plotted. Lisbeth is one of the most iconic characters in thriller fiction!"},
+      {"reviewer": "Imran Hossain", "rating": 4.5, "comment": "শুরুতে একটু ধীর গতি, কিন্তু পরে আর থামানো যায়নি। দুর্দান্ত একটি বই।"}
+    ],
+    "whyReadersLoveIt": "Readers love Lisbeth Salander — a fierce, complex heroine unlike any other. The intricate plot and Swedish setting create an immersive, addictive reading experience."
+  },
+  {
+    "booksid": "EX-2025-006",
+    "booksname": "The Hitchhiker's Guide to the Galaxy - দ্য হিচহাইকারস গাইড",
+    "authername": "Douglas Adams",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780345391803-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 850,
+    "newPrice": 680,
+    "saveAmount": 170,
+    "stock": 37,
+    "format": {"paper": 680, "hardcover": 1050, "ebooks": 330},
+    "description": "The Hitchhiker's Guide to the Galaxy is Douglas Adams's uproarious science fiction comedy. When Earth is demolished to make way for a hyperspace bypass, Arthur Dent is rescued by his friend Ford Prefect, an alien researcher for the Hitchhiker's Guide. Together, they embark on a hilarious journey through space, encountering eccentric characters, absurd situations, and the answer to the ultimate question of life, the universe, and everything: 42. Adams's wit and imagination are on full display in this wildly inventive novel. It's a satirical take on science fiction that has become a beloved classic. Hilarious, philosophical, and utterly original.",
+    "details": {"pages": 224, "publisher": "Del Rey", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0345391803", "publicationDate": "1995-09-27", "dimensions": "4.2 x 0.6 x 6.9 inches", "genre": "Science Fiction / Comedy"},
+    "reviews": [
+      {"reviewer": "Fahim Uddin", "rating": 5, "comment": "হাসতে হাসতে পেট ব্যথা! ডগলাস অ্যাডামসের কল্পনা অসাধারণ। ৪২ এর রহস্য সবাইকে জানা উচিত।"},
+      {"reviewer": "Maliha Noor", "rating": 5, "comment": "Hilarious and surprisingly philosophical. A must-read for any sci-fi fan. Don't panic!"},
+      {"reviewer": "Arif Chowdhury", "rating": 4.5, "comment": "ব্রিটিশ হাস্যরস আর সায়েন্স ফিকশনের মিশ্রণ চমৎকার। হালকা মেজাজে পড়ার মতো বই।"}
+    ],
+    "whyReadersLoveIt": "Readers love the absurd humor and the surprisingly deep questions underneath. It's a book that makes you laugh out loud while also making you think about life."
+  },
+  {
+    "booksid": "EX-2025-007",
+    "booksname": "The Little Prince - দ্য লিটল প্রিন্স",
+    "authername": "Antoine de Saint-Exupéry",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780156012195-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.9,
+    "oldPrice": 750,
+    "newPrice": 580,
+    "saveAmount": 170,
+    "stock": 55,
+    "format": {"paper": 580, "hardcover": 900, "ebooks": 280},
+    "description": "The Little Prince is Antoine de Saint-Exupéry's poetic masterpiece that transcends generations. A pilot stranded in the Sahara Desert meets a young prince who has traveled from a tiny asteroid, visiting strange planets and meeting peculiar adults. Through the prince's innocent observations, the book critiques the absurdities of adult life and celebrates the wisdom of childhood. It explores themes of love, friendship, loss, and the importance of seeing with the heart. This deceptively simple tale is filled with philosophical depth and emotional resonance. Beautifully illustrated by the author, The Little Prince is a timeless meditation on what truly matters in life. A book that reads differently at every age.",
+    "details": {"pages": 96, "publisher": "Harvest", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0156012195", "publicationDate": "2000-05-15", "dimensions": "5.2 x 0.3 x 8.0 inches", "genre": "Classic / Fable"},
+    "reviews": [
+      {"reviewer": "Nusrat Jahan", "rating": 5, "comment": "প্রতিবার পড়লে নতুন অর্থ খুঁজে পাই। ছোট্ট রাজপুত্রের চোখে পৃথিবী দেখার অভিজ্ঞতা অসাধারণ।"},
+      {"reviewer": "Sabbir Ahmed", "rating": 5, "comment": "A beautiful, profound little book. It reminds you what's truly important in life. A must-read for everyone!"},
+      {"reviewer": "Mariam Chowdhury", "rating": 5, "comment": "ছোটদের গল্প মনে হলেও বড়দের জন্য অনেক গভীর শিক্ষা আছে। বাংলা অনুবাদও চমৎকার।"}
+    ],
+    "whyReadersLoveIt": "Readers love its simplicity and depth. The prince's innocent wisdom reminds adults of what they've forgotten, and the book's message about seeing with the heart stays with you forever."
+  },
+  {
+    "booksid": "EX-2025-008",
+    "booksname": "Dune - ডিউন",
+    "authername": "Frank Herbert",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780441172719-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 1250,
+    "newPrice": 950,
+    "saveAmount": 300,
+    "stock": 33,
+    "format": {"paper": 950, "hardcover": 1450, "ebooks": 450},
+    "description": "Dune is Frank Herbert's epic science fiction masterpiece set on the desert planet of Arrakis. Young Paul Atreides and his family are thrust into a political struggle for control of the planet's precious spice, the most valuable substance in the universe. As Paul navigates betrayal, prophecy, and destiny, he becomes a leader of the Fremen people and a central figure in a galactic conflict. Herbert's world-building is extraordinary, featuring intricate politics, ecology, religion, and philosophy. Dune is not just a space adventure but a profound exploration of human nature, power, and survival. It remains one of the most influential science fiction novels ever written.",
+    "details": {"pages": 688, "publisher": "Ace", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0441172719", "publicationDate": "1990-09-01", "dimensions": "4.2 x 1.5 x 7.5 inches", "genre": "Science Fiction / Epic"},
+    "reviews": [
+      {"reviewer": "Tanvir Alam", "rating": 5, "comment": "সায়েন্স ফিকশনের মাস্টারপিস! আরাকিসের পৃথিবী, স্পাইসের রহস্য আর পল আত্রেইদেসের যাত্রা অসাধারণ।"},
+      {"reviewer": "Farzana Yasmin", "rating": 4.5, "comment": "Epic world-building and deep themes. It's dense but rewarding. A must-read for sci-fi fans!"},
+      {"reviewer": "Rashed Khan", "rating": 4.5, "comment": "শুরুতে একটু জটিল মনে হয়েছে, কিন্তু ধীরে ধীরে মুগ্ধ করে। রাজনীতি আর পরিবেশের বর্ণনা চমৎকার।"}
+    ],
+    "whyReadersLoveIt": "Readers love the incredible world-building and the blend of politics, religion, and ecology. It's a novel that rewards careful reading and offers something new each time."
+  },
+  {
+    "booksid": "EX-2025-009",
+    "booksname": "The Shining - দ্য শাইনিং",
+    "authername": "Stephen King",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780307743657-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 1000,
+    "newPrice": 780,
+    "saveAmount": 220,
+    "stock": 42,
+    "format": {"paper": 780, "hardcover": 1180, "ebooks": 380},
+    "description": "The Shining is Stephen King's terrifying masterpiece about the Torrance family. Jack Torrance takes a job as the winter caretaker of the isolated Overlook Hotel, hoping to write his novel and rebuild his family life. But as the snow isolates them, the hotel's malevolent presence begins to influence Jack, while his young son Danny possesses psychic abilities—the shining—that attract supernatural forces. King masterfully builds dread through claustrophobic atmosphere and psychological depth. The Shining is not just a horror novel but a powerful exploration of addiction, trauma, and family dysfunction. It remains one of the most terrifying and influential horror stories ever written.",
+    "details": {"pages": 659, "publisher": "Anchor Books", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0307743657", "publicationDate": "2012-06-26", "dimensions": "4.2 x 1.4 x 7.5 inches", "genre": "Horror / Psychological Thriller"},
+    "reviews": [
+      {"reviewer": "Rashed Khan", "rating": 5, "comment": "ভয়ের চূড়ান্ত অনুভূতি! ওভারলুক হোটেলের পরিবেশ এতটাই ভয়াবহ যে রাতে পড়তে ভয় লেগেছে।"},
+      {"reviewer": "Nusrat Jahan", "rating": 4.5, "comment": "Terrifying and deeply psychological. King at his best. The atmosphere is incredibly creepy!"},
+      {"reviewer": "Sajid Reza", "rating": 4.5, "comment": "শুধু হরর নয়, পরিবারের ভাঙন আর আসক্তির গল্পও। কিং এর লেখা অসাধারণ।"}
+    ],
+    "whyReadersLoveIt": "Readers love the claustrophobic atmosphere and how King builds dread slowly. It's not just jump scares — it's a deep psychological horror that stays with you."
+  },
+  {
+    "booksid": "EX-2025-010",
+    "booksname": "The Road - দ্য রোড",
+    "authername": "Cormac McCarthy",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780307387899-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.5,
+    "oldPrice": 900,
+    "newPrice": 700,
+    "saveAmount": 200,
+    "stock": 36,
+    "format": {"paper": 700, "hardcover": 1080, "ebooks": 340},
+    "description": "The Road is Cormac McCarthy's haunting post-apocalyptic novel about a father and son journeying through a scorched, desolate America. The world is ash, the sun is obscured, and civilization has collapsed. The father and son push a shopping cart containing their few belongings, traveling south toward the coast and hope. They must scavenge for food, avoid dangerous survivors, and cling to the fire of humanity within them. McCarthy's spare, poetic prose creates a devastatingly bleak yet tender portrait of love and survival. It explores themes of mortality, hope, and what it means to be human in the worst circumstances. A deeply moving, unforgettable read.",
+    "details": {"pages": 287, "publisher": "Vintage", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0307387899", "publicationDate": "2006-09-26", "dimensions": "5.2 x 0.7 x 8.0 inches", "genre": "Post-Apocalyptic / Literary Fiction"},
+    "reviews": [
+      {"reviewer": "Ahad Rahman", "rating": 5, "comment": "বাবা-ছেলের সম্পর্ক এত হৃদয়স্পর্শী! ধ্বংসের মাঝেও ভালোবাসার শক্তি অসাধারণভাবে ফুটে উঠেছে।"},
+      {"reviewer": "Rumana Akter", "rating": 4.5, "comment": "Bleak, moving, and beautifully written. McCarthy's prose is spare but powerful. Bring tissues!"},
+      {"reviewer": "Nabin Hossain", "rating": 4.5, "comment": "গল্পটি কঠিন হলেও ভালোবাসা ও আশার বার্তা অসাধারণ। মাঝে মাঝে পড়তে কষ্ট হয়েছে।"}
+    ],
+    "whyReadersLoveIt": "Readers love the tender father-son bond amidst overwhelming despair. McCarthy's spare prose makes every moment feel precious and devastating."
+  },
+  {
+    "booksid": "EX-2025-011",
+    "booksname": "The Importance of Being Earnest - দ্য ইমপর্টেন্স অফ বিং আর্নেস্ট",
+    "authername": "Oscar Wilde",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780486264783-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 700,
+    "newPrice": 540,
+    "saveAmount": 160,
+    "stock": 50,
+    "format": {"paper": 540, "hardcover": 850, "ebooks": 260},
+    "description": "The Importance of Being Earnest is Oscar Wilde's sparkling comedy of manners and mistaken identities. Set in Victorian England, it follows two young gentlemen, Jack and Algernon, who both invent fictitious identities to escape their responsibilities and woo the women they love. The play's wit is razor-sharp, its dialogue endlessly quotable, and its plot full of delightful absurdities. Wilde satirizes Victorian society, marriage, and identity with brilliant wordplay and irony. This timeless comedy remains one of the most performed plays in English literature. It is a treat for anyone who enjoys smart humor, clever dialogue, and a light-hearted but incisive critique of social conventions.",
+    "details": {"pages": 64, "publisher": "Dover Publications", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0486264783", "publicationDate": "1990-07-01", "dimensions": "5.2 x 0.2 x 8.3 inches", "genre": "Comedy / Classic Drama"},
+    "reviews": [
+      {"reviewer": "Nusrat Jahan", "rating": 5, "comment": "অস্কার ওয়াইল্ডের রসিকতা অসাধারণ! প্রতিটি সংলাপে মজা। হাসতে হাসতে শেষ করেছি।"},
+      {"reviewer": "Sabbir Ahmed", "rating": 5, "comment": "Brilliantly witty and hilarious. Wilde's dialogue is pure gold. A must-read for anyone who loves comedy!"},
+      {"reviewer": "Mariam Chowdhury", "rating": 4.5, "comment": "ভিক্টোরিয়ান সমাজের ব্যঙ্গাত্মক চিত্রಣ। ছোট নাটক হলেও হাসির উপাদান প্রচুর।"}
+    ],
+    "whyReadersLoveIt": "Readers love the brilliant wordplay and the absurd situations. It's a short, hilarious read that also makes you appreciate the art of smart comedy."
+  },
+  {
+    "booksid": "EX-2025-012",
+    "booksname": "The Old Man and the Sea - দ্য ওল্ড ম্যান অ্যান্ড দ্য সি",
+    "authername": "Ernest Hemingway",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780684801223-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 800,
+    "newPrice": 620,
+    "saveAmount": 180,
+    "stock": 44,
+    "format": {"paper": 620, "hardcover": 950, "ebooks": 300},
+    "description": "The Old Man and the Sea is Ernest Hemingway's Pulitzer Prize-winning novella about Santiago, an aging Cuban fisherman who has gone eighty-four days without catching a fish. He sails far into the Gulf Stream and hooks a giant marlin, beginning an epic struggle that lasts three days. Hemingway's minimalist prose captures the beauty, brutality, and dignity of the natural world. This story is a powerful meditation on perseverance, the human spirit, and the relationship between man and nature. Through Santiago's determination, readers witness what it means to fight with grace and dignity even when victory is uncertain. A short, profound masterpiece of American literature.",
+    "details": {"pages": 127, "publisher": "Scribner", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0684801223", "publicationDate": "1995-06-01", "dimensions": "5.3 x 0.4 x 8.0 inches", "genre": "Classic / Literary Fiction"},
+    "reviews": [
+      {"reviewer": "Shafin Ahmed", "rating": 5, "comment": "ছোট একটি বই, কিন্তু গভীরতা অসাধারণ! সান্তিয়াগোর দৃঢ়তা আর সমুদ্রের সাথে যুদ্ধ হৃদয়স্পর্শী।"},
+      {"reviewer": "Taslima Akter", "rating": 5, "comment": "A masterpiece of simplicity. Hemingway's prose is powerful and moving. The struggle with the marlin is unforgettable!"},
+      {"reviewer": "Rashed Khan", "rating": 4.5, "comment": "মানুষের সংগ্রাম ও dignity এর অসাধারণ চিত্রায়ণ। প্রতিটি বাক্যে গভীরতা আছে।"}
+    ],
+    "whyReadersLoveIt": "Readers love the simple yet profound story of perseverance. Santiago's struggle represents the human condition, and the book's message about dignity in defeat resonates deeply."
+  },
+  {
+    "booksid": "EX-2025-013",
+    "booksname": "The Picture of Dorian Gray - দ্য পিকচার অফ ডোরিয়ান গ্রে",
+    "authername": "Oscar Wilde",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780141439570-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 850,
+    "newPrice": 660,
+    "saveAmount": 190,
+    "stock": 43,
+    "format": {"paper": 660, "hardcover": 1000, "ebooks": 320},
+    "description": "The Picture of Dorian Gray is Oscar Wilde's only novel and a dark, dazzling exploration of vanity, morality, and the soul. Dorian Gray, a handsome young man, becomes enchanted by the idea that beauty is everything. When a portrait of him is painted, he wishes that the painting would age instead of him—and the wish comes true. As Dorian indulges in every pleasure and vice without consequence, his portrait grows increasingly grotesque, revealing the corruption of his soul. Wilde's prose is elegant and aphoristic, and his exploration of aestheticism versus morality is profound. This gothic classic remains a haunting meditation on beauty, youth, and the price of excess.",
+    "details": {"pages": 254, "publisher": "Penguin Classics", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0141439570", "publicationDate": "2003-02-04", "dimensions": "5.1 x 0.7 x 7.8 inches", "genre": "Gothic / Classic Fiction"},
+    "reviews": [
+      {"reviewer": "Ayesha Rahman", "rating": 5, "comment": "সৌন্দর্য আর নৈতিকতার দ্বন্দ্ব অসাধারণভাবে ফুটে উঠেছে। ডোরিয়ানের পতন হৃদয়স্পর্শী।"},
+      {"reviewer": "Rafi Chowdhury", "rating": 4.5, "comment": "Wilde's prose is stunning. The story is dark and philosophical. A haunting meditation on vanity and consequence!"},
+      {"reviewer": "Nusrat Jahan", "rating": 4.5, "comment": "গথিক ক্লাসিকের সেরা উদাহরণ। প্রতিকৃতির রহস্য আর ডোরিয়ানের চরিত্রের পরিবর্তন চমৎকার।"}
+    ],
+    "whyReadersLoveIt": "Readers love the elegant prose and the fascinating premise. It's a chilling exploration of what happens when we chase beauty and pleasure at the cost of our soul."
+  },
+  {
+    "booksid": "EX-2025-014",
+    "booksname": "The Handmaid's Tale - দ্য হ্যান্ডমেইডস টেল",
+    "authername": "Margaret Atwood",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780385490818-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 950,
+    "newPrice": 740,
+    "saveAmount": 210,
+    "stock": 39,
+    "format": {"paper": 740, "hardcover": 1120, "ebooks": 360},
+    "description": "The Handmaid's Tale is Margaret Atwood's chilling dystopian novel set in Gilead, a totalitarian regime where women are stripped of their rights. Offred, a Handmaid, is forced into reproductive servitude for a powerful Commander and his wife. Through her inner monologue, Offred remembers her past life and navigates the dangerous politics of a society built on fear and control. Atwood's novel explores themes of power, gender, and resistance in a terrifyingly plausible future. It is both a feminist classic and a gripping page-turner. This powerful story of survival and rebellion has become more relevant than ever, making it essential reading for anyone concerned with freedom and women's rights.",
+    "details": {"pages": 311, "publisher": "Anchor", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0385490818", "publicationDate": "1998-03-16", "dimensions": "5.1 x 0.8 x 8.0 inches", "genre": "Dystopian Fiction"},
+    "reviews": [
+      {"reviewer": "Taslima Akter", "rating": 5, "comment": "ভয়াবহ রকমের প্রাসঙ্গিক! নারীদের অধিকার কেড়ে নিলে সমাজ কী হয়, তা দেখিয়ে দেয়। অফরেডের সংগ্রাম হৃদয়স্পর্শী।"},
+      {"reviewer": "Sajid Reza", "rating": 4.5, "comment": "Terrifying and powerful. Atwood's world feels frighteningly real. A must-read for everyone!"},
+      {"reviewer": "Rumana Akter", "rating": 4.5, "comment": "ডিস্টোপিয়ান ফিকশনের সেরা উদাহরণ। নারীদের কণ্ঠস্বর আর সংগ্রাম অসাধারণভাবে ফুটে উঠেছে।"}
+    ],
+    "whyReadersLoveIt": "Readers love how terrifyingly plausible the world feels. Atwood's prose is sharp and poetic, and Offred's voice is unforgettable. It sparks important conversations about freedom and rights."
+  },
+  {
+    "booksid": "EX-2025-015",
+    "booksname": "The Bell Jar - দ্য বেল জার",
+    "authername": "Sylvia Plath",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780060837020-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.6,
+    "oldPrice": 850,
+    "newPrice": 660,
+    "saveAmount": 190,
+    "stock": 38,
+    "format": {"paper": 660, "hardcover": 1000, "ebooks": 320},
+    "description": "The Bell Jar is Sylvia Plath's semi-autobiographical novel about Esther Greenwood, a young woman who seems to have everything—a prestigious internship, academic success, and a bright future. Yet beneath the surface, Esther struggles with depression and a growing sense of alienation from the world around her. Plath's prose is sharp, witty, and devastatingly honest as she captures Esther's mental deterioration with unflinching clarity. This novel is a powerful exploration of mental illness, societal expectations, and the search for identity. It is a landmark of confessional literature and remains a deeply affecting read for anyone who has ever felt trapped by expectations or overwhelmed by the weight of life.",
+    "details": {"pages": 244, "publisher": "Harper Perennial", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0060837020", "publicationDate": "2005-08-02", "dimensions": "5.3 x 0.6 x 8.0 inches", "genre": "Autobiographical Fiction / Classic"},
+    "reviews": [
+      {"reviewer": "Sumaiya Islam", "rating": 5, "comment": "মানসিক অসুস্থতার বর্ণনা এত সৎ আর হৃদয়স্পর্শী! প্ল্যাথের লেখা অসাধারণ।"},
+      {"reviewer": "Rashed Khan", "rating": 4.5, "comment": "Honest and devastating. Plath's prose is sharp and poetic. A powerful exploration of mental health!"},
+      {"reviewer": "Nusrat Jahan", "rating": 4.5, "comment": "কঠিন বিষয় হলেও পড়তে ভালো লেগেছে। এস্থারের সংগ্রামের সাথে empathize করা যায়।"}
+    ],
+    "whyReadersLoveIt": "Readers love the brutally honest depiction of mental illness and the witty, poetic prose. It's a book that makes people feel less alone in their struggles."
+  },
+  {
+    "booksid": "EX-2025-016",
+    "booksname": "The Namesake - দ্য নেমসেক",
+    "authername": "Jhumpa Lahiri",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780618485222-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.6,
+    "oldPrice": 900,
+    "newPrice": 700,
+    "saveAmount": 200,
+    "stock": 41,
+    "format": {"paper": 700, "hardcover": 1080, "ebooks": 340},
+    "description": "The Namesake is Jhumpa Lahiri's moving novel about identity, family, and cultural displacement. It follows Gogol Ganguli, born in America to Bengali immigrant parents, as he navigates the tension between his Indian heritage and American upbringing. Through the story of Gogol's name—chosen by his father after a Russian writer—Lahiri explores how names and cultures shape our sense of self. Spanning decades and continents, this beautifully written novel captures the immigrant experience with warmth and precision. It is a deeply personal story about family, love, and the search for belonging. Lahiri's prose is elegant and emotionally resonant, making this a truly unforgettable read.",
+    "details": {"pages": 291, "publisher": "Mariner Books", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0618485222", "publicationDate": "2004-09-01", "dimensions": "5.3 x 0.7 x 8.0 inches", "genre": "Literary Fiction / Cultural"},
+    "reviews": [
+      {"reviewer": "Ayesha Rahman", "rating": 5, "comment": "প্রবাসী জীবনের টানাপোড়েন সুন্দরভাবে ফুটে উঠেছে। গোগোলের নামের অর্থ আর পরিচয়ের খোঁজ অসাধারণ।"},
+      {"reviewer": "Sabbir Ahmed", "rating": 4.5, "comment": "Beautifully written and deeply moving. Lahiri captures the immigrant experience with warmth and precision!"},
+      {"reviewer": "Mariam Chowdhury", "rating": 4.5, "comment": "বাংলা সংস্কৃতি আর আমেরিকান জীবনের মিশ্রণ চমৎকারভাবে এসেছে। প্রবাসীদের পড়া উচিত।"}
+    ],
+    "whyReadersLoveIt": "Readers love its exploration of identity and belonging, especially those who understand the immigrant experience. Lahiri's prose is elegant, and the story feels deeply personal."
+  },
+  {
+    "booksid": "EX-2025-017",
+    "booksname": "The Kite Runner - দ্য কাইট রানার",
+    "authername": "Khaled Hosseini",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781594631931-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 950,
+    "newPrice": 720,
+    "saveAmount": 230,
+    "stock": 38,
+    "format": {"paper": 720, "hardcover": 1100, "ebooks": 360},
+    "description": "Amir and Hassan grow up together in Kabul, flying kites and sharing secrets, yet separated by social class and ethnic tensions. When a terrible event shatters their friendship, Amir carries the weight of his guilt for decades. Years later, an opportunity for redemption leads him back to Taliban-ruled Afghanistan to atone for his past. Khaled Hosseini's debut novel is a powerful story of betrayal, loyalty, and the possibility of redemption. It offers a heartbreaking glimpse of Afghan history and culture, while exploring universal themes of guilt, love, and the courage to do what is right. A truly unforgettable and deeply moving novel.",
+    "details": {"pages": 371, "publisher": "Riverhead Books", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-1594631931", "publicationDate": "2003-05-29", "dimensions": "5.1 x 0.9 x 7.8 inches", "genre": "Fiction / Historical"},
+    "reviews": [
+      {"reviewer": "Sadman Rahman", "rating": 5, "comment": "কাঁদিয়ে ছেড়েছে! বন্ধুত্ব, বিশ্বাসঘাতকতা আর মুক্তির গল্প এত হৃদয়স্পর্শী হতে পারে ভাবিনি।"},
+      {"reviewer": "Farhana Islam", "rating": 5, "comment": "A masterpiece. Hosseini's storytelling is powerful and unforgettable. I was in tears by the end."},
+      {"reviewer": "Naimul Hasan", "rating": 4.5, "comment": "আফগানিস্তানের ইতিহাস ও সংস্কৃতির সাথে পরিচয় করিয়ে দেয়। প্রতিটি পাতা টান টান উত্তেজনা।"}
+    ],
+    "whyReadersLoveIt": "Readers love it because it's impossible to forget. The emotional weight of Amir's guilt and his journey toward redemption resonates deeply."
+  },
+  {
+    "booksid": "EX-2025-018",
+    "booksname": "The Monk Who Sold His Ferrari - দ্য মঙ্ক হু সোল্ড হিজ ফেরারি",
+    "authername": "Robin Sharma",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780061125898-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.6,
+    "oldPrice": 850,
+    "newPrice": 660,
+    "saveAmount": 190,
+    "stock": 46,
+    "format": {"paper": 660, "hardcover": 1000, "ebooks": 320},
+    "description": "The Monk Who Sold His Ferrari is Robin Sharma's inspirational fable about Julian Mantle, a high-profile lawyer who suffers a heart attack and decides to sell all his possessions, including his beloved Ferrari. He travels to India and returns with a new philosophy for living. Through Julian's story, Sharma shares practical wisdom on self-mastery, health, purpose, and inner peace. The book uses a conversational narrative to present life-changing lessons in an accessible way. It teaches readers how to overcome fear, live with passion, and find balance in a busy world. This modern classic has inspired millions to rethink their priorities and embrace a more meaningful life.",
+    "details": {"pages": 208, "publisher": "HarperOne", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0061125898", "publicationDate": "2006-04-25", "dimensions": "5.2 x 0.6 x 8.0 inches", "genre": "Self-Help / Inspirational"},
+    "reviews": [
+      {"reviewer": "Fahim Uddin", "rating": 5, "comment": "জীবনের অগ্রাধিকার পুনর্বিবেচনা করতে শেখায়। সফল হওয়ার পাশাপাশি সুখী হওয়ার 중요তা বোঝায়।"},
+      {"reviewer": "Maliha Noor", "rating": 4.5, "comment": "Inspiring and practical. The fable format makes the wisdom easy to remember and apply!"},
+      {"reviewer": "Arif Chowdhury", "rating": 4.5, "comment": "ব্যস্ত জীবনে শান্তি খুঁজতে চাইলে পড়া উচিত। বাংলা অনুবাদও চমৎকার।"}
+    ],
+    "whyReadersLoveIt": "Readers love the simple, actionable lessons wrapped in a compelling story. It's a reminder that success means nothing without health, purpose, and inner peace."
+  },
+  {
+    "booksid": "EX-2025-019",
+    "booksname": "The Power of Positive Thinking - দ্য পাওয়ার অফ পজিটিভ থিংকিং",
+    "authername": "Norman Vincent Peale",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780743234801-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.5,
+    "oldPrice": 800,
+    "newPrice": 620,
+    "saveAmount": 180,
+    "stock": 48,
+    "format": {"paper": 620, "hardcover": 950, "ebooks": 300},
+    "description": "The Power of Positive Thinking is Norman Vincent Peale's classic guide to transforming your life through the power of optimistic thinking. First published in 1952, this book has inspired millions to overcome obstacles, build confidence, and achieve their goals. Peale shares practical techniques for replacing negative thoughts with positive affirmations, developing faith, and improving relationships. He argues that our thoughts shape our reality, and by changing our mindset, we can change our circumstances. This timeless book offers a blend of psychological insights, spiritual wisdom, and practical advice. It remains a cornerstone of the self-help genre and a source of inspiration for anyone seeking a more fulfilling, confident life.",
+    "details": {"pages": 240, "publisher": "Touchstone", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-0743234801", "publicationDate": "2003-03-12", "dimensions": "5.3 x 0.7 x 8.2 inches", "genre": "Self-Help / Motivation"},
+    "reviews": [
+      {"reviewer": "Rashedul Islam", "rating": 5, "comment": "ইতিবাচক চিন্তার শক্তি এত গভীরভাবে ব্যাখ্যা করা হয়েছে। নেতিবাচকতা থেকে বেরিয়ে আসতে সাহায্য করেছে।"},
+      {"reviewer": "Lubna Farzana", "rating": 4.5, "comment": "A timeless classic on positive thinking. The affirmations and techniques are practical and easy to apply!"},
+      {"reviewer": "Tuhin Hasan", "rating": 4.5, "comment": "পুরনো হলেও এর শিক্ষা আজও প্রাসঙ্গিক। আত্মবিশ্বাস বাড়াতে চমৎকার একটি বই।"}
+    ],
+    "whyReadersLoveIt": "Readers love its practical affirmations and the inspiring stories. It's a foundational self-help book that has helped millions shift their mindset toward positivity."
+  },
+  {
+    "booksid": "EX-2025-020",
+    "booksname": "The Art of Happiness - দ্য আর্ট অফ হ্যাপিনেস",
+    "authername": "Dalai Lama & Howard C. Cutler",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781573221115-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 950,
+    "newPrice": 740,
+    "saveAmount": 210,
+    "stock": 42,
+    "format": {"paper": 740, "hardcover": 1120, "ebooks": 360},
+    "description": "The Art of Happiness is a landmark collaboration between the Dalai Lama and psychiatrist Howard C. Cutler. Through a series of dialogues and psychological insights, they explore the nature of happiness and how to cultivate it in everyday life. Drawing from Buddhist philosophy and modern psychology, they offer practical advice on overcoming negative emotions, developing compassion, and finding purpose. The Dalai Lama argues that happiness is not dependent on external circumstances but can be nurtured through inner discipline. This book provides a roadmap for emotional well-being that is both spiritually grounded and scientifically informed. It is a profound and accessible guide for anyone seeking lasting happiness and a more meaningful life.",
+    "details": {"pages": 384, "publisher": "Riverhead Books", "language": "English (বাংলা অনুবাদসহ)", "isbn": "978-1573221115", "publicationDate": "1998-10-01", "dimensions": "5.1 x 1.0 x 8.0 inches", "genre": "Spirituality / Psychology"},
+    "reviews": [
+      {"reviewer": "Nusrat Jahan", "rating": 5, "comment": "দালাই লামা ও সাইকোলজির মিশ্রণ অসাধারণ! সুখের প্রকৃতি ও তা অর্জনের উপায় সুন্দরভাবে বোঝানো হয়েছে।"},
+      {"reviewer": "Sabbir Ahmed", "rating": 5, "comment": "Profound yet accessible. The dialogues feel like conversations with a wise friend. A life-changing book!"},
+      {"reviewer": "Mariam Chowdhury", "rating": 4.5, "comment": "মানসিক শান্তি ও সুখের জন্য চমৎকার একটি গাইড। বৌদ্ধ দর্শন আর আধুনিক মনোবিজ্ঞানের মিশ্রণ ভালো লেগেছে।"}
+    ],
+    "whyReadersLoveIt": "Readers love the warm, conversational tone and the blend of Eastern wisdom with Western psychology. It offers practical tools for managing emotions and finding lasting happiness."
+  }
+]

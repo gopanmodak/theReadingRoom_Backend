@@ -1,24 +1,24 @@
 // Controllers/newArrivals.js
 const newBooksProducts = require("../ApiData/NewArrivals.json");
-const newArraivals = require("../Model/NewArrivals.js");
+const newArrivalsBooks = require("../Model/NewArrivals.js");
 
+//Post newArrivalsBooks
 const postNewArrivalsBooks = async (req, res) => {
   try {
-    const count = await newArraivals.countDocuments();
+    const count = await newArrivalsBooks.countDocuments();
 
     if (count > 0) {
       return res.status(400).send({
         message: "New Arraivals Books alreday added",
-      });    
+      });
     }
 
+    const result = await newArrivalsBooks.insertMany(newBooksProducts);
 
-     const result = await newArraivals.insertMany(newBooksProducts);
-
-      res.status(200).send({
-        message: "Data added",
-        insertedCount: result.insertedCount,
-      });
+    res.status(200).send({
+      message: "Data added",
+      insertedCount: result.insertedCount,
+    });
   } catch (error) {
     res.status(500).send({
       message: "Servar error new arraivals book not found",
@@ -27,4 +27,41 @@ const postNewArrivalsBooks = async (req, res) => {
   }
 };
 
-module.exports = { postNewArrivalsBooks };
+//Get newArrivalsBooks
+const getNewArrivalsBooks = async (req, res) => {
+  try {
+    const result = await newArrivalsBooks.find();
+    res.status(200).send(result);
+  } catch (error) {
+    res.status(500).send({
+      message: "Servar error new arraivals book not found",
+      error: error.message,
+    });
+  }
+};
+
+//get single newArrivalsBooks
+const getSingleNewArrivalsBooks = async (req, res) => {
+  try {
+    const { id } = req.params;
+    const result = await newArrivalsBooks.findById(id);
+
+    if (!result) {
+      return res.status(404).send({
+        message: "New Arrivals Book not found",
+      });
+    }
+
+    res.status(200).send(result);
+  } catch (error) {
+    res.status(500).send({
+      message: "Servar error single new arraivals book not found",
+    });
+  }
+};
+
+module.exports = {
+  postNewArrivalsBooks,
+  getNewArrivalsBooks,
+  getSingleNewArrivalsBooks,
+};

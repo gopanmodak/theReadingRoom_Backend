@@ -1,0 +1,502 @@
+[
+  {
+    "booksid": "BS-2025-001",
+    "booksname": "The Subtle Art of Not Giving a F*ck - দ্য সাবটল আর্ট",
+    "authername": "Mark Manson",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780062457714-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 1050,
+    "newPrice": 820,
+    "saveAmount": 230,
+    "stock": 60,
+    "format": {
+      "paper": 820,
+      "hardcover": 1250,
+      "ebooks": 400
+    },
+    "description": "The Subtle Art of Not Giving a F*ck is a counterintuitive approach to living a good life. Mark Manson argues that our obsession with positivity is actually harmful and that true happiness comes from accepting life's struggles. Through humorous storytelling and blunt truths, he teaches readers to focus only on what truly matters and let go of the rest. This book challenges conventional self-help wisdom and offers a refreshingly honest perspective on life, relationships, and happiness. It is a must-read for anyone tired of toxic positivity and ready for real, lasting change.",
+    "details": {
+      "pages": 224,
+      "publisher": "HarperOne",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0062457714",
+      "publicationDate": "2016-09-13",
+      "dimensions": "5.3 x 0.7 x 8.0 inches",
+      "genre": "Self-Help / Philosophy"
+    },
+    "reviews": [
+      {
+        "reviewer": "Rafiul Islam",
+        "rating": 5,
+        "comment": "সত্যি কথা বলতে এই বইটি আমার জীবনদর্শন বদলে দিয়েছে। সবকিছু নিয়ে এত চিন্তা করার দরকার নেই।"
+      },
+      {
+        "reviewer": "Nadia Sultana",
+        "rating": 4.5,
+        "comment": "Brutally honest and refreshing. Mark Manson doesn't sugarcoat anything, and that's exactly why it works!"
+      },
+      {
+        "reviewer": "Imran Hossain",
+        "rating": 5,
+        "comment": "প্রথমে একটু অদ্ভুত লেগেছিল, কিন্তু পড়তে পড়তে বুঝলাম এটাই আসল সত্য। দারুণ একটি বই।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love its brutally honest approach to life. It cuts through the noise of modern self-help and delivers real, uncomfortable truths in a hilarious way — the Bengali-English edition makes it even more relatable for Bangladeshi readers."
+  },
+  {
+    "booksid": "BS-2025-002",
+    "booksname": "Sapiens: A Brief History of Humankind - স্যাপিয়েন্স",
+    "authername": "Yuval Noah Harari",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.9,
+    "oldPrice": 1350,
+    "newPrice": 1050,
+    "saveAmount": 300,
+    "stock": 55,
+    "format": {
+      "paper": 1050,
+      "hardcover": 1600,
+      "ebooks": 500
+    },
+    "description": "Sapiens is a sweeping narrative that explores the history of humankind from the Stone Age to the modern era. Yuval Noah Harari masterfully weaves together anthropology, history, and philosophy to explain how Homo sapiens came to dominate the planet. He examines the Cognitive, Agricultural, and Scientific Revolutions, revealing how our species' unique ability to believe in shared fictions—like money, religion, and nations—shaped our world. This thought-provoking book challenges everything we think we know about ourselves and raises profound questions about our future as a species.",
+    "details": {
+      "pages": 498,
+      "publisher": "Harper",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0062316097",
+      "publicationDate": "2015-02-10",
+      "dimensions": "6.0 x 1.3 x 9.0 inches",
+      "genre": "History / Anthropology"
+    },
+    "reviews": [
+      {
+        "reviewer": "Asaduzzaman Khan",
+        "rating": 5,
+        "comment": "মানবসভ্যতার ইতিহাস এত সুন্দর করে আর কেউ বলতে পারত না। প্রতিটি অধ্যায় নতুন কিছু শেখায়।"
+      },
+      {
+        "reviewer": "Taslima Akter",
+        "rating": 5,
+        "comment": "Mind-blowing! Harari changes the way you see the world. This book should be required reading for everyone."
+      },
+      {
+        "reviewer": "Sajid Reza",
+        "rating": 4.5,
+        "comment": "চমৎকার একটি বই, তবে কিছু অংশ একটু কঠিন মনে হয়েছে। তবুও পড়া উচিত সবার।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love how Harari connects history, science, and philosophy in one grand story. It answers big questions like 'Why did humans come to rule the world?' and leaves readers thinking for weeks after finishing."
+  },
+  {
+    "booksid": "BS-2025-003",
+    "booksname": "The Psychology of Money - দ্য সাইকোলজি অফ মানি",
+    "authername": "Morgan Housel",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg",
+      "https://images.unsplash.com/photo-1554224155-6726b3ff858f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 1150,
+    "newPrice": 880,
+    "saveAmount": 270,
+    "stock": 48,
+    "format": {
+      "paper": 880,
+      "hardcover": 1350,
+      "ebooks": 420
+    },
+    "description": "The Psychology of Money explores how our behavior, emotions, and personal history shape our financial decisions more than any spreadsheet ever could. Morgan Housel shares nineteen timeless lessons through engaging stories, showing that doing well with money isn't about being smart but about behaving well. From the importance of saving to the power of compounding, this book reframes how we think about wealth, greed, and happiness. It is a must-read for anyone who wants to understand the psychological side of financial success and live a richer life both financially and emotionally.",
+    "details": {
+      "pages": 256,
+      "publisher": "Harriman House",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0857197689",
+      "publicationDate": "2020-09-08",
+      "dimensions": "5.5 x 0.8 x 8.5 inches",
+      "genre": "Personal Finance / Psychology"
+    },
+    "reviews": [
+      {
+        "reviewer": "Mahmudul Hasan",
+        "rating": 5,
+        "comment": "টাকার প্রতি আমার দৃষ্টিভঙ্গি পুরোপুরি বদলে গেছে। ১৯টি অধ্যায়ের প্রতিটি রত্নের মতো।"
+      },
+      {
+        "reviewer": "Farzana Yasmin",
+        "rating": 5,
+        "comment": "A masterpiece on personal finance. It's not about numbers, it's about behavior. Highly recommended!"
+      },
+      {
+        "reviewer": "Rezaul Karim",
+        "rating": 4.5,
+        "comment": "বাংলাদেশের প্রেক্ষাপটেও অনেক কিছু প্রযোজ্য। তরুণদের অবশ্যই পড়া উচিত।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love that it doesn't just teach finance — it teaches life. The stories are memorable, the lessons are timeless, and the Bengali-English edition makes complex financial psychology easy to digest."
+  },
+  {
+    "booksid": "BS-2025-004",
+    "booksname": "Ikigai - ইকিগাই",
+    "authername": "Héctor García & Francesc Miralles",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780143130727-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.6,
+    "oldPrice": 900,
+    "newPrice": 680,
+    "saveAmount": 220,
+    "stock": 42,
+    "format": {
+      "paper": 680,
+      "hardcover": 1080,
+      "ebooks": 330
+    },
+    "description": "Ikigai reveals the Japanese secret to a long and happy life. Héctor García and Francesc Miralles traveled to Okinawa, where people live longer than anywhere else on Earth, to uncover their philosophy of ikigai — the reason we wake up in the morning. This book explores how finding your purpose, eating well, moving naturally, and staying connected with community can transform your life. It blends ancient Japanese wisdom with modern science to offer a practical guide to living with meaning, balance, and joy every single day.",
+    "details": {
+      "pages": 208,
+      "publisher": "Penguin Life",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0143130727",
+      "publicationDate": "2017-08-24",
+      "dimensions": "5.1 x 0.6 x 7.8 inches",
+      "genre": "Self-Help / Lifestyle"
+    },
+    "reviews": [
+      {
+        "reviewer": "Nusrat Jahan",
+        "rating": 5,
+        "comment": "জাপানি দর্শনের এই সরল ব্যাখ্যা অসাধারণ। প্রতিদিনের জীবনে কাজে লাগানোর মতো অনেক টিপস আছে।"
+      },
+      {
+        "reviewer": "Shakil Ahmed",
+        "rating": 4.5,
+        "comment": "A calming, inspiring read. It makes you think about what truly matters in life. Perfect for a weekend read!"
+      },
+      {
+        "reviewer": "Maliha Rahman",
+        "rating": 4.5,
+        "comment": "ছোট একটি বই, কিন্তু জীবনযাপনের দর্শন নিয়ে বড় শিক্ষা দেয়। বাংলা অনুবাদও সুন্দর।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love its calming, gentle approach to life. The ikigai concept helps people find purpose without pressure, and the Japanese wisdom feels fresh and practical in today's fast-paced world."
+  },
+  {
+    "booksid": "BS-2025-005",
+    "booksname": "1984 - নাইনটিন এইটি ফোর",
+    "authername": "George Orwell",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.9,
+    "oldPrice": 850,
+    "newPrice": 650,
+    "saveAmount": 200,
+    "stock": 38,
+    "format": {
+      "paper": 650,
+      "hardcover": 1050,
+      "ebooks": 320
+    },
+    "description": "1984 is George Orwell's chilling dystopian masterpiece that continues to resonate today. In a world ruled by Big Brother, Winston Smith works at the Ministry of Truth, rewriting history and suppressing free thought. He secretly rebels against the totalitarian regime, only to find that resistance comes at a terrible cost. This novel explores surveillance, propaganda, and the terrifying power of authoritarianism. With concepts like 'doublethink' and 'thoughtcrime,' Orwell created a vocabulary that shapes how we talk about freedom and control today. A powerful warning about the dangers of unchecked power.",
+    "details": {
+      "pages": 328,
+      "publisher": "Signet Classic",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0451524935",
+      "publicationDate": "1961-01-01",
+      "dimensions": "4.2 x 0.9 x 7.0 inches",
+      "genre": "Dystopian Fiction"
+    },
+    "reviews": [
+      {
+        "reviewer": "Ahad Rahman",
+        "rating": 5,
+        "comment": "ভয়াবহ রকমের প্রাসঙ্গিক一本书। Big Brother আজও আমাদের ওপর নজর রাখছে।"
+      },
+      {
+        "reviewer": "Rumana Akter",
+        "rating": 5,
+        "comment": "A terrifying yet essential read. Orwell's vision of the future feels more real than ever. Unforgettable!"
+      },
+      {
+        "reviewer": "Nabin Hossain",
+        "rating": 4.5,
+        "comment": "কঠিন একটি বই, তবুও প্রতিটি মানুষকে একবার পড়া উচিত। স্বাধীনতার মূল্য বুঝতে শেখায়।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love how Orwell's chilling vision still feels prophetic. Words like 'Big Brother is watching you' have become part of our culture, and the story is a powerful reminder of why freedom of thought matters."
+  },
+  {
+    "booksid": "BS-2025-006",
+    "booksname": "Zero to One - জিরো টু ওয়ান",
+    "authername": "Peter Thiel",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780804139298-L.jpg",
+      "https://images.unsplash.com/photo-1554224155-6726b3ff858f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 1050,
+    "newPrice": 800,
+    "saveAmount": 250,
+    "stock": 44,
+    "format": {
+      "paper": 800,
+      "hardcover": 1250,
+      "ebooks": 390
+    },
+    "description": "Zero to One is Peter Thiel's brilliant guide to startups and the future of innovation. He argues that true progress comes not from copying what works but from creating something entirely new — going from zero to one. Drawing on his experience as co-founder of PayPal and an early investor in Facebook, Thiel shows why competition is for losers and why monopolies drive innovation. This book challenges conventional business wisdom and offers a contrarian framework for building companies that matter. It is essential reading for entrepreneurs, investors, and anyone who wants to shape the future rather than just follow it.",
+    "details": {
+      "pages": 224,
+      "publisher": "Crown Business",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0804139298",
+      "publicationDate": "2014-09-16",
+      "dimensions": "5.3 x 0.7 x 8.0 inches",
+      "genre": "Business / Entrepreneurship"
+    },
+    "reviews": [
+      {
+        "reviewer": "Fahad Chowdhury",
+        "rating": 5,
+        "comment": "স্টার্টআপ নিয়ে চমৎকার একটি বই। প্রতিযোগিতা নয়, আলাদা কিছু তৈরি করার গুরুত্ব বুঝিয়েছে।"
+      },
+      {
+        "reviewer": "Sumona Parvin",
+        "rating": 4.5,
+        "comment": "Thought-provoking and contrarian. Thiel's insights on monopoly and innovation are truly eye-opening!"
+      },
+      {
+        "reviewer": "Tarek Hasan",
+        "rating": 4.5,
+        "comment": "উদ্যোক্তাদের জন্য অবশ্যপাঠ্য। বাংলাদেশের স্টার্টআপ ইকোসিস্টেমের জন্যও অনেক শিক্ষণীয়।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love its bold, contrarian ideas. Thiel's question — 'What important truth do very few people agree with you on?' — sticks with you long after reading, and the book offers practical lessons for building something truly new."
+  },
+  {
+    "booksid": "BS-2025-007",
+    "booksname": "Deep Work - ডিপ ওয়ার্ক",
+    "authername": "Cal Newport",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 1100,
+    "newPrice": 850,
+    "saveAmount": 250,
+    "stock": 46,
+    "format": {
+      "paper": 850,
+      "hardcover": 1300,
+      "ebooks": 410
+    },
+    "description": "Deep Work is Cal Newport's powerful guide to achieving extraordinary focus in a distracted world. He argues that the ability to concentrate without distraction is becoming increasingly rare — and therefore increasingly valuable. This book offers a rigorous training regimen for cultivating deep work, drawing on neuroscience, psychology, and real-world examples. Newport shows how professionals and students can reclaim their attention and produce better work faster. Whether you're struggling with social media addiction or simply want to be more productive, this book provides practical strategies to transform your habits and unlock your full potential.",
+    "details": {
+      "pages": 296,
+      "publisher": "Grand Central Publishing",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-1455586691",
+      "publicationDate": "2016-01-05",
+      "dimensions": "5.5 x 0.9 x 8.2 inches",
+      "genre": "Productivity / Self-Help"
+    },
+    "reviews": [
+      {
+        "reviewer": "Naimur Rahman",
+        "rating": 5,
+        "comment": "সোশ্যাল মিডিয়ার আসক্তি থেকে মুক্তি পাওয়ার জন্য চমৎকার একটি বই। মনোযোগ ফিরিয়ে আনতে শিখিয়েছে।"
+      },
+      {
+        "reviewer": "Sharmin Sultana",
+        "rating": 5,
+        "comment": "A life-changing book for anyone struggling with focus. Newport's strategies are practical and immediately applicable!"
+      },
+      {
+        "reviewer": "Rasel Mahmud",
+        "rating": 4.5,
+        "comment": "ছাত্র-ছাত্রীদের জন্য বিশেষভাবে উপকারী। পড়াশোনায় মনোযোগ বাড়াতে সাহায্য করেছে।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love that it addresses the modern crisis of distraction. The practical routines and rules for deep focus help people reclaim their attention and produce meaningful work in an age of constant notifications."
+  },
+  {
+    "booksid": "BS-2025-008",
+    "booksname": "The Power of Now - দ্য পাওয়ার অফ নাউ",
+    "authername": "Eckhart Tolle",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781577314806-L.jpg",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.7,
+    "oldPrice": 950,
+    "newPrice": 720,
+    "saveAmount": 230,
+    "stock": 36,
+    "format": {
+      "paper": 720,
+      "hardcover": 1120,
+      "ebooks": 350
+    },
+    "description": "The Power of Now is Eckhart Tolle's spiritual classic that teaches readers to live fully in the present moment. He explains that most human suffering comes from excessive thinking about the past and future. By learning to observe our thoughts without judgment and connect with the present moment, we can find inner peace and liberation from anxiety. This book offers simple yet profound practices for mindfulness and self-awareness. It has transformed millions of lives worldwide and continues to be a guiding light for anyone seeking spiritual growth, emotional healing, and a deeper sense of inner calm.",
+    "details": {
+      "pages": 236,
+      "publisher": "New World Library",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-1577314806",
+      "publicationDate": "2004-08-19",
+      "dimensions": "5.5 x 0.7 x 8.5 inches",
+      "genre": "Spirituality / Mindfulness"
+    },
+    "reviews": [
+      {
+        "reviewer": "Moinul Hossain",
+        "rating": 5,
+        "comment": "বর্তমান মুহূর্তে বেঁচে থাকার শিল্প শিখিয়েছে। উদ্বেগ কমাতে অসাধারণ কাজ করে।"
+      },
+      {
+        "reviewer": "Lamia Chowdhury",
+        "rating": 4.5,
+        "comment": "A spiritual masterpiece. Reading it felt like meditation. Peaceful and deeply transformative."
+      },
+      {
+        "reviewer": "Arman Hossain",
+        "rating": 4.5,
+        "comment": "কিছু অংশ একটু দার্শনিক মনে হয়েছে, তবে মূল বার্তা অসাধারণ। ধীরে ধীরে পড়া উচিত।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love its simple yet profound message: peace is found in the present moment. Many report reduced anxiety and a greater sense of inner calm after reading, making it a go-to book for spiritual seekers."
+  },
+  {
+    "booksid": "BS-2025-009",
+    "booksname": "The Great Gatsby - দ্য গ্রেট গ্যাটসবি",
+    "authername": "F. Scott Fitzgerald",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+      "https://images.unsplash.com/photo-1476275466078-4007374efbbe",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.6,
+    "oldPrice": 850,
+    "newPrice": 630,
+    "saveAmount": 220,
+    "stock": 34,
+    "format": {
+      "paper": 630,
+      "hardcover": 1020,
+      "ebooks": 310
+    },
+    "description": "The Great Gatsby is F. Scott Fitzgerald's iconic novel about the American Dream in the Jazz Age. Narrator Nick Carraway observes the mysterious millionaire Jay Gatsby, who throws lavish parties in hopes of winning back his lost love, Daisy Buchanan. This novel captures the glamour, excess, and moral emptiness of the 1920s. With its lyrical prose and haunting themes of love, wealth, and disillusionment, it remains one of the most beloved classics in English literature. The story is a timeless reflection on the emptiness of chasing material dreams and the human longing for meaning beyond wealth and status.",
+    "details": {
+      "pages": 180,
+      "publisher": "Scribner",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0743273565",
+      "publicationDate": "2004-09-30",
+      "dimensions": "5.3 x 0.5 x 8.2 inches",
+      "genre": "Classic Fiction / Romance"
+    },
+    "reviews": [
+      {
+        "reviewer": "Zahidul Islam",
+        "rating": 5,
+        "comment": "জ্যাজ যুগের আমেরিকান স্বপ্নের অসাধারণ চিত্রায়ণ। লেখার সৌন্দর্য মুগ্ধ করে।"
+      },
+      {
+        "reviewer": "Sadia Afrin",
+        "rating": 4.5,
+        "comment": "A classic that never loses its charm. Gatsby's longing for Daisy is both beautiful and tragic!"
+      },
+      {
+        "reviewer": "Nazmul Hasan",
+        "rating": 4.5,
+        "comment": "ছোট একটি বই, কিন্তু গভীরতা অনেক। তরুণদের পড়া উচিত।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love the beautiful prose, the tragic romance, and the timeless theme of chasing dreams. Gatsby's green light has become a universal symbol of longing, making this book an essential classic for every generation."
+  },
+  {
+    "booksid": "BS-2025-010",
+    "booksname": "How to Win Friends and Influence People - হাউ টু উইন ফ্রেন্ডস",
+    "authername": "Dale Carnegie",
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780671027032-L.jpg",
+      "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc"
+    ],
+    "rating": 4.8,
+    "oldPrice": 900,
+    "newPrice": 680,
+    "saveAmount": 220,
+    "stock": 55,
+    "format": {
+      "paper": 680,
+      "hardcover": 1080,
+      "ebooks": 330
+    },
+    "description": "How to Win Friends and Influence People is Dale Carnegie's timeless classic on human relationships. First published in 1936, this book has sold millions of copies and remains one of the most influential self-help books ever written. Carnegie teaches readers simple yet powerful techniques for making people like you, winning them to your way of thinking, and changing attitudes without causing resentment. Through real-life stories and practical examples, he shows how small changes in behavior can lead to extraordinary results in personal and professional life. An essential guide for anyone seeking better relationships and greater success.",
+    "details": {
+      "pages": 320,
+      "publisher": "Pocket Books",
+      "language": "English (বাংলা অনুবাদসহ)",
+      "isbn": "978-0671027032",
+      "publicationDate": "1998-10-01",
+      "dimensions": "4.2 x 0.9 x 6.8 inches",
+      "genre": "Self-Help / Communication"
+    },
+    "reviews": [
+      {
+        "reviewer": "Asif Mahmud",
+        "rating": 5,
+        "comment": "মানুষের সাথে সম্পর্ক গড়ার জন্য সবচেয়ে সেরা বই। প্রতিটি অধ্যায় বাস্তব জীবনে কাজে লেগেছে।"
+      },
+      {
+        "reviewer": "Tahmina Akter",
+        "rating": 5,
+        "comment": "A timeless classic! The principles are simple yet powerful. Changed the way I communicate with others."
+      },
+      {
+        "reviewer": "Riyad Hossain",
+        "rating": 4.5,
+        "comment": "ক্লাসিক একটি বই। পুরনো হলেও এর শিক্ষা আজও প্রাসঙ্গিক।"
+      }
+    ],
+    "whyReadersLoveIt": "Readers love its simple, actionable advice that works in real life. The principles — like never criticizing, always praising, and making others feel important — are timeless and have helped millions build better relationships."
+  }
+]

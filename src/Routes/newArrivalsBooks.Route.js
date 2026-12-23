@@ -1,11 +1,14 @@
 const express = require("express");
 const router = express.Router();
 
+const {
+  postNewArrivalsBooks,
+  getNewArrivalsBooks,
+  getSingleNewArrivalsBooks,
+} = require("../Controllers/newArrivals");
 
-const {postNewArrivalsBooks}=require('../Controllers/newArrivals')
+router.post("/api/post/newArrivalsBooks", postNewArrivalsBooks);
+router.get("/api/get/newArrivalsBooks", getNewArrivalsBooks);
+router.get("/api/get/single/newArrivalsBooks/:id", getSingleNewArrivalsBooks);
 
-
-router.post('/api/newArrivalsBooks',postNewArrivalsBooks)
-
-
-module.exports= router
+module.exports = router;
