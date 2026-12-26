@@ -4,6 +4,7 @@ const app = express();
 const cookieParser = require('cookie-parser');
 
 
+
 // Middleware
 app.use(express.json());
 app.use(cors({ origin: "http://localhost:5173", credentials: true }));
@@ -17,6 +18,7 @@ app.use(require('./Routes/user.Routes'));
 app.use(require('./Routes/user.Routes'));
 app.use(require('./Routes/user.Routes'));
 app.use(require('./Routes/newArrivalsBooks.Route'))
+
 
 app.get('/', (req,res)=>{
   res.send('Our server is okay running successfully.')
