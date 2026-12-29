@@ -136,6 +136,6 @@ const newArrivalsSchema = new mongoose.Schema(
   }
 );
 
-const newArrivalsBooks = mongoose.model("Book", newArrivalsSchema);
+const newArrivalsBooks = mongoose.model("NewBook", newArrivalsSchema);
 
 module.exports = newArrivalsBooks;

@@ -40,7 +40,7 @@ const getNewArrivalsBooks = async (req, res) => {
   }
 };
 
-//get single newArrivalsBooks
+//Get single newArrivalsBooks
 const getSingleNewArrivalsBooks = async (req, res) => {
   try {
     const { id } = req.params;
