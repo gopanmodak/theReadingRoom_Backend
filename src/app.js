@@ -19,6 +19,7 @@ app.use(require('./Routes/user.Routes'));
 app.use(require('./Routes/user.Routes'));
 app.use(require('./Routes/newArrivalsBooks.Route'))
 app.use(require('./Routes/bestSelling.Routes'))
+app.use(require('./Routes/featuredBooks.routes'))
 
 
 app.get('/', (req,res)=>{

@@ -9,19 +9,20 @@ const postNewArrivalsBooks = async (req, res) => {
 
     if (count > 0) {
       return res.status(400).send({
-        message: "New Arraivals Books alreday added",
+        message: "New Arraivals Books Alreday Added",
+        sucess:false
       });
     }
 
     const result = await newArrivalsBooks.insertMany(newBooksProducts);
 
     res.status(200).send({
-      message: "Data added",
+      message: "Data Added",
       insertedCount: result.insertedCount,
     });
   } catch (error) {
     res.status(500).send({
-      message: "Servar error new arraivals book not found",
+      message: "Servar Error POST New Arraivals Book Not Found",
       error: error.message,
     });
   }
@@ -34,7 +35,7 @@ const getNewArrivalsBooks = async (req, res) => {
     res.status(200).send(result);
   } catch (error) {
     res.status(500).send({
-      message: "Servar error new arraivals book not found",
+      message: "Servar Error GET New Arraivals Book Not Found",
       error: error.message,
     });
   }
@@ -48,14 +49,15 @@ const getSingleNewArrivalsBooks = async (req, res) => {
 
     if (!result) {
       return res.status(404).send({
-        message: "New Arrivals Book not found",
+        message: "New Arrivals Book Not Found",
+        sucess:false
       });
     }
 
     res.status(200).send(result);
   } catch (error) {
     res.status(500).send({
-      message: "Servar error single new arraivals book not found",
+      message: "Servar Error GET SINGLE New Arraivals Book Not Found",
     });
   }
 };

@@ -7,18 +7,19 @@ const postBestSellingBooks = async (req, res) => {
     const count = await bestSellingsBooks.countDocuments();
     if (count > 0) {
       return res.status(400).send({
-        message: "New BestSelling Books alreday added",
+        message: "New BestSelling Books Alreday Added",
+        sucess: false,
       });
     }
 
     const result = await bestSellingsBooks.insertMany(bestSellingsBooksData);
     res.status(201).send({
-      message: "Books added sucessfully",
+      message: "Books Added Sucessfully",
       insertedCount: result.insertedCount,
     });
   } catch (error) {
     res.status(500).send({
-      message: "Server error bestselling book not post",
+      message: "Server Error Bestselling Books Not POST",
     });
   }
 };
@@ -30,42 +31,44 @@ const getBestSellingBooks = async (req, res) => {
     const result = await bestSellingsBooks.find();
     if (result.length === 0) {
       return res.status(404).send({
-        message: "Server Error Bestselling Book is not found DB",
+        message: "Server Error Bestselling Books Is Not Found DB",
+        sucess:false
       });
     }
 
     res.status(200).send(result);
   } catch (error) {
     res.status(500).send({
-      message: "Server Error Bestselling Book Not Get",
+      message: "Server Error Bestselling Not Not GET",
       error: error.message,
     });
   }
 };
 
-
 //GET Best selling Books
 
-const getSingleBestSellingBooks =async (req,res) => {
+const getSingleBestSellingBooks = async (req, res) => {
   try {
-    const {id} =req.params
-    const result = await bestSellingsBooks.findById(id)
-    if(!result){
+    const { id } = req.params;
+    const result = await bestSellingsBooks.findById(id);
+    if (!result) {
       return res.status(404).send({
-        message: "Error ...books not found",
-        error:error.message
-      })
+        message: "Error ...Bestselling Books Not Found",
+        error: error.message,
+      });
     }
 
-    res.status(201).send(result)
-    
+    res.status(200).send(result);
   } catch (error) {
-      res.status(500).send({
+    res.status(500).send({
       success: false,
-      message: "Failed to retrieve Bestselling Books",
+      message: "Failed To Retrieve Single Bestselling Books GET",
       error: error.message,
     });
   }
-  
-}
-module.exports = { postBestSellingBooks, getBestSellingBooks,getSingleBestSellingBooks };
+};
+module.exports = {
+  postBestSellingBooks,
+  getBestSellingBooks,
+  getSingleBestSellingBooks,
+};
